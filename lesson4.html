@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SoundStart Lesson 4: Application and Practice</title>
+<meta name="claude:search" content="Application and Practice: teaching short vowel words, gentle correction, blending and segmenting, words to stories, feedback, scenarios, progress checks, mock lesson, certificate">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<script>
+/* Opens only inside Dr Maria's TrainerCentral course. Teacher preview: add #teacher-preview to the address. */
+(function(){var ok=/(^|\.)(trainercentral|trainercentralsite|zohositescontent|zoho)\.(in|com)$/;
+function host(u){try{return new URL(u).hostname}catch(e){return ''}}
+var inFrame=false;try{inFrame=window.self!==window.top}catch(e){inFrame=true}
+var allowed=location.hash==='#teacher-preview'||location.protocol==='file:'||location.hostname==='localhost'||location.hostname==='127.0.0.1';
+if(!allowed&&inFrame){var list=[];try{if(location.ancestorOrigins)for(var i=0;i<location.ancestorOrigins.length;i++)list.push(location.ancestorOrigins[i])}catch(e){}if(document.referrer)list.push(document.referrer);
+ for(var j=0;j<list.length;j++){if(ok.test(host(list[j]))){allowed=true;break}}}
+if(!allowed)document.documentElement.classList.add('locked')})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f2219);--ink:light-dark(#143326,#eef7f0);--soft:light-dark(#f2f9ef,#173126);--line:light-dark(#d5e8d2,#2b4a3b);--green:#1f7a4d;--leaf:#2fa866;--sun:#ffd23f;--coral:#ff6b57;--sky:light-dark(#e2f3ff,#16324a);--mute:light-dark(#4f6b5d,#a9c4b5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.steps button,.tsz button{font-family:"Baloo 2","Atkinson Hyperlegible",system-ui,sans-serif}
+header,main,footer{zoom:var(--z,1)}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{border:0;border-radius:16px;min-height:44px}
+button:focus-visible{outline:4px solid var(--coral);outline-offset:3px}
+h1,h2,h3{line-height:1.1;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.btn{background:var(--sun);color:#143326;font-weight:700;padding:6px 18px;box-shadow:0 4px 0 #d9a900}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #d9a900}
+.btn.g{background:var(--leaf);color:#fff;box-shadow:0 4px 0 #1b7a45}
+.btn.c{background:var(--coral);color:#fff;box-shadow:0 4px 0 #c94b3a}
+.btn.o{background:var(--bg);border:2px solid var(--line);box-shadow:none}
+.btn:disabled{opacity:.45;cursor:default}
+.hi{color:var(--coral);font-weight:800}
+.pic{width:100%;height:auto;display:block}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.jump{animation:jump .5s}@keyframes jump{40%{transform:translateY(-12px) scale(1.05)}}
+html.locked body>*{display:none!important}html.locked body>#lockmsg{display:flex!important}
+#lockmsg{display:none;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;background:#1f7a4d;color:#fff;font:600 22px/1.4 "Baloo 2",system-ui,sans-serif}#lockmsg div{max-width:520px}
+header{background:var(--green);color:#fff;padding:14px 0 16px}
+.ht{display:flex;align-items:center;gap:14px}
+.ht svg{width:64px;height:74px;flex:none}
+.ht small{display:block;opacity:.9;font-size:18px;font-weight:600}
+.ht h1{font-size:clamp(28px,5vw,42px);font-weight:800}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.steps button{background:rgba(255,255,255,.16);color:#fff;min-height:44px;padding:0 14px;border-radius:22px;font-weight:700;font-size:18px}
+.steps button.done{background:rgba(255,255,255,.3)}
+.steps button[aria-current=true]{background:#fff;color:#143326}
+main{padding:22px 0 30px}
+.step{display:none}.step.on{display:block}
+.step h2{font-size:clamp(26px,4vw,36px);font-weight:800}
+.lead{color:var(--mute);margin:6px 0 18px;font-size:21px;max-width:820px}
+.card{background:var(--soft);border:2px solid var(--line);border-radius:24px;padding:16px}
+.tip{display:flex;gap:12px;align-items:flex-start;background:var(--sky);border-radius:22px;padding:12px 16px;margin-top:18px}
+.tip svg{width:52px;height:60px;flex:none}
+.tip b{display:block}
+.tip p{margin:2px 0;font-size:20px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;border-top:2px solid var(--line);padding-top:16px}
+.msg{text-align:center;font-weight:700;font-size:22px;min-height:32px;margin-top:10px}
+footer{padding:10px 0 40px;text-align:center;color:var(--mute);font-size:17px}
+.ht{justify-content:space-between}.ht>div:nth-child(2){flex:1}
+.tsz{display:flex;gap:4px;align-items:center;flex:none;font-size:17px;font-weight:700}
+.tsz button{background:rgba(255,255,255,.16);color:#fff;min-height:44px;min-width:48px;border-radius:14px;font-weight:800;padding:0 8px}
+.tsz button[aria-pressed=true]{background:#fff;color:#143326}
+@media(max-width:600px){.ht{flex-wrap:wrap}.tsz{order:3;width:100%;justify-content:flex-end}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="lockmsg"><div>This page opens inside Dr Maria's SoundStart Boot Camp on TrainerCentral.<br><br>Please sign in to your course to continue.</div></div>
+<header><div class="wrap"><div class="ht"><svg viewBox="0 0 120 140" class="pipsvg" role="img" aria-label="Pip the parrot"><path d="M10 118 Q60 108 112 120" stroke="#8a5a2b" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M52 112 L38 138 L50 136 L58 114Z" fill="#2c7be5"/><path d="M60 112 L56 139 L66 136 L66 114Z" fill="#ff6b57"/><ellipse cx="60" cy="84" rx="27" ry="34" fill="#34b86a"/><ellipse cx="66" cy="92" rx="15" ry="22" fill="#ffd23f"/><ellipse cx="44" cy="86" rx="12" ry="26" fill="#1f8f50" transform="rotate(12 44 86)"/><circle cx="62" cy="44" r="26" fill="#34b86a"/><path d="M44 22 Q50 6 60 18 Q64 4 72 20" fill="#ff6b57"/><ellipse cx="72" cy="42" rx="10" ry="11" fill="#fff"/><circle cx="73" cy="41" r="5" fill="#143326"/><circle cx="75" cy="39" r="1.6" fill="#fff"/><path d="M80 44 Q98 40 96 58 Q90 52 82 54Z" fill="#ff9f1c"/><path class="jaw" d="M80 53 Q90 56 89 62 Q82 62 79 56Z" fill="#e07b00"/></svg><div><small>SoundStart Boot Camp, Day 3</small><h1>Application and Practice</h1></div><div class="tsz" role="group" aria-label="Text size"><span>Text size</span><button data-z="1" style="font-size:18px">A</button><button data-z="1.15" style="font-size:22px">A+</button><button data-z="1.3" style="font-size:26px">A++</button></div></div><nav class="steps" id="steps" aria-label="Steps"></nav></div></header>
+<main class="wrap">
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+h3{font-size:25px;margin-bottom:6px}
+.howto{background:light-dark(#fff8e1,#3a3212);border:3px solid #f0cf5a;border-radius:22px;padding:14px 18px;margin:0 0 18px}
+.howto .hh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.howto .hh b{font:800 24px "Baloo 2",sans-serif}
+.howto ol{margin:8px 0 0;padding-left:28px}
+.howto li{margin:6px 0;padding-left:4px}
+.howto li.now{background:var(--sun);color:#143326;border-radius:8px}
+.ov{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:760px){.ov{grid-template-columns:minmax(0,1fr)}}
+.ov .card h3{font-size:23px}
+.ov ul{margin:6px 0 0;padding-left:22px}
+.opts{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.opts button,.tog{background:var(--soft);border:2px solid var(--line);padding:6px 16px;font-weight:700}
+.opts button[aria-pressed=true],.tog[aria-pressed=true]{background:var(--sun);border-color:#e0b400;color:#143326}
+.script{display:grid;gap:10px;margin-top:10px}
+.line{display:grid;grid-template-columns:110px minmax(0,1fr);gap:12px;align-items:start;background:var(--soft);border-radius:18px;padding:10px 14px;border:3px solid transparent}
+.line.now{border-color:var(--coral)}
+.line .who{font:800 20px "Baloo 2",sans-serif;border-radius:12px;padding:4px 8px;text-align:center}
+.line .who.t{background:var(--green);color:#fff}.line .who.c{background:#9b5de5;color:#fff}.line .who.b{background:var(--sun);color:#143326}
+.line p{margin:0}
+.line .do{color:var(--mute);font-size:18px;font-style:italic}
+.wordpic{display:flex;align-items:center;gap:14px;justify-content:center}
+.wordpic svg{width:110px;height:110px}
+.wordpic .w{font:800 60px "Baloo 2",sans-serif;letter-spacing:.06em}
+.rec{background:var(--sky);border-radius:20px;padding:14px;margin-top:14px}
+.rec .row{justify-content:flex-start}
+.rec .t{font:800 26px "Baloo 2",sans-serif;min-width:80px}
+.rec .live{display:inline-block;width:14px;height:14px;border-radius:50%;background:#e2572f;margin-right:6px;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.2}}
+.checks{display:grid;gap:8px;margin-top:10px}
+.checks label{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:14px;padding:8px 12px;cursor:pointer}
+.checks input{width:26px;height:26px;flex:none;accent-color:var(--green);margin-top:2px}
+.steps4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:10px 0}
+@media(max-width:760px){.steps4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.p4{background:var(--soft);border-radius:18px;padding:12px;text-align:center}
+.p4 b{display:block;font:800 30px "Baloo 2",sans-serif;color:var(--green)}
+.scen{display:grid;gap:14px}
+.sc{background:var(--soft);border-radius:20px;padding:14px 18px}
+.sc .who2{font:800 24px/1.2 "Baloo 2",sans-serif;margin:0 0 4px}
+.sc .opts2{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.sc .opts2 button{background:var(--bg);border:2px solid var(--line);text-align:left;padding:8px 14px;font-size:20px}
+.sc .opts2 button.ok{background:light-dark(#e3f7e8,#1d4632);border-color:var(--leaf)}
+.sc .opts2 button.no{border-color:var(--coral)}
+.sc .why{display:none;margin:8px 0 0}
+.sc .say2{display:none;margin-top:8px;background:var(--bg);border-left:6px solid var(--leaf);border-radius:12px;padding:8px 12px}
+.sc.done .why,.sc.done .say2{display:block}
+.demo{display:flex;justify-content:center;gap:8px;margin:12px 0;min-height:100px;align-items:center}
+.t2{min-width:74px;height:86px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:800 48px/1 "Baloo 2",sans-serif;padding:0 12px;background:var(--sun);color:#143326;box-shadow:0 5px 0 #d9a900;transition:margin .6s cubic-bezier(.4,1.4,.5,1),transform .3s}
+.t2.vow{background:var(--coral);color:#fff;box-shadow:0 5px 0 #c94b3a}
+.t2.lit{transform:translateY(-10px)}
+.demo.apart .t2{margin:0 20px}.demo.mid .t2{margin:0 8px}.demo.together .t2{margin:0 -4px}
+.cap{text-align:center;font:800 26px "Baloo 2",sans-serif;min-height:40px}
+.boxes{display:flex;gap:10px;justify-content:center;margin:12px 0}
+.boxes button{width:80px;height:80px;border:4px dashed var(--green);border-radius:16px;background:var(--bg);font:800 40px "Baloo 2",sans-serif}
+.boxes button.on{border-style:solid;background:var(--soft)}
+.lvl{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.lvl button{background:var(--soft);border:2px solid var(--line);padding:6px 16px;font-weight:700}
+.lvl button[aria-pressed=true]{background:var(--green);color:#fff;border-color:var(--green)}
+.reader{display:grid;grid-template-columns:140px minmax(0,1fr);gap:16px;align-items:center;background:var(--soft);border-radius:24px;padding:14px;margin-bottom:12px}
+@media(max-width:560px){.reader{grid-template-columns:minmax(0,1fr)}.reader svg{max-width:110px;margin:0 auto}}
+.sent{font:800 clamp(28px,5vw,38px)/1.5 "Baloo 2",sans-serif}
+.sent span{border-radius:10px;padding:0 4px}
+.sent span.now{background:var(--sun);color:#143326}
+.wlist{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.wlist button{background:var(--bg);border:3px solid var(--line);border-radius:18px;padding:8px;display:flex;flex-direction:column;align-items:center;font:800 30px "Baloo 2",sans-serif;width:140px}
+.wlist svg{width:90px;height:90px}
+.pool{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+.chip{background:var(--bg);border:3px solid var(--line);padding:8px 16px;font-weight:700;text-align:left;border-radius:16px}
+.chip[aria-pressed=true]{border-color:var(--coral)}
+.chip.placed{opacity:.35}
+.bins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.bins{grid-template-columns:minmax(0,1fr)}}
+.bin{background:var(--sky);border-radius:22px;padding:12px;min-height:130px;text-align:left;border:3px solid transparent;font:inherit;color:inherit}
+.bin h4{margin:0;font:800 24px/1.1 "Baloo 2",sans-serif}
+.bin p{margin:2px 0 8px;color:var(--mute);font-size:18px}
+.bin .in{display:flex;flex-direction:column;gap:6px}
+.bin .in span{background:var(--bg);border-radius:12px;padding:4px 10px;font-size:18px}
+.field{display:flex;flex-direction:column;gap:4px;font-weight:700}
+select,input[type=text],textarea{font:inherit;font-size:20px;padding:8px 12px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+.fb{font-size:24px;font-weight:700;background:var(--soft);border-left:8px solid var(--leaf);border-radius:16px;padding:14px 18px;margin-top:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:760px){.grid3{grid-template-columns:minmax(0,1fr)}}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:10px;margin:12px 0}
+.sgrid button{height:84px;border-radius:16px;font:800 34px "Baloo 2",sans-serif;border:3px solid var(--line);background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1}
+.sgrid button small{font:700 14px "Atkinson Hyperlegible",sans-serif;margin-top:4px}
+.sgrid button.s1{background:#fff4c2;border-color:#e0b400;color:#143326}
+.sgrid button.s2{background:#d8f3df;border-color:#2fa866;color:#143326}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:18px}
+.legend span{padding:2px 10px;border-radius:10px;border:2px solid var(--line)}
+.wcheck{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px}
+.wcheck div{display:flex;align-items:center;justify-content:space-between;background:var(--soft);border-radius:14px;padding:6px 10px}
+.wcheck b{font:800 30px "Baloo 2",sans-serif}
+.wcheck button{width:48px;height:48px;border-radius:12px;background:var(--bg);border:2px solid var(--line);font-size:24px;font-weight:800;padding:0}
+.wcheck button[aria-pressed=true].y{background:var(--leaf);color:#fff}
+.wcheck button[aria-pressed=true].n{background:var(--coral);color:#fff}
+.timer{font:800 48px "Baloo 2",sans-serif;text-align:center}
+.cmp{display:grid;gap:12px}
+.cmp .rq{background:var(--soft);border-radius:18px;padding:10px 14px}
+.cmp .rq p{margin:0 0 6px;font-weight:700}
+.cmp .rq .opts{margin:0}
+.bars{display:grid;grid-template-columns:90px minmax(0,1fr);gap:4px 10px;align-items:center;margin-top:8px;font-size:18px}
+.bars .b{height:22px;border-radius:11px;background:var(--line);overflow:hidden}
+.bars .b i{display:block;height:100%;border-radius:11px}
+.cert{border:6px double var(--green);border-radius:24px;padding:24px;text-align:center;background:var(--soft);margin-top:14px}
+.cert h3{font-size:32px;color:var(--green)}
+.cert ul{display:inline-block;text-align:left;margin:10px auto}
+.score{font:800 28px "Baloo 2",sans-serif;text-align:center;margin-top:14px}
+#printroot{display:none}
+@media print{html.printing body>*:not(#printroot){display:none!important}html.printing #printroot{display:block!important}}
+</style>
+
+<!-- 1 -->
+<section class="step" data-short="Your Day 3">
+ <h2>Day 3: Application and Practice</h2>
+ <p class="lead">Today you stop learning about phonics and start teaching it. You will practise with real words, try out the language of gentle correction, and plan and record a short mock lesson.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Read the three cards below. They show everything you will do today, in order.</li><li>Use the step buttons at the top, or the Next button at the bottom of each step, to move through the lesson. You can go back at any time.</li><li>Each step starts with a yellow box like this one. Press <b>Listen to these instructions</b> to hear them read aloud.</li><li>Some steps have a <b>recorder</b>. Press <b>Record</b>, allow the microphone if your browser asks, speak, then press <b>Stop</b>. Press <b>Play</b> to listen, or <b>Download</b> to keep the file.</li><li>Your answers are saved on this device, so you can stop and come back later.</li></ol></div>
+ <div class="ov">
+  <div class="card"><h3>Guided teaching practice</h3><ul><li>Teach short vowel words</li><li>Correct mistakes gently</li><li>Demonstrate blending and segmenting</li><li>Words, then sentences, then mini-stories</li><li>Give supportive feedback</li></ul></div>
+  <div class="card"><h3>Real-life scenarios</h3><ul><li>When a child gets stuck</li><li>When a child resists</li><li>Simplifying for struggling readers</li><li>Building independent reading habits</li></ul></div>
+  <div class="card"><h3>Your mock lesson and certificate</h3><ul><li>Check a learner's progress</li><li>Plan and record a 5-minute mock lesson</li><li>See how far you have come</li><li>Final check, then your certificate</li></ul></div>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>What you need today</h3><p style="margin:0">Headphones or a speaker, a microphone (your phone or laptop microphone is fine), and a quiet place for 10 minutes. If you can, ask a child, a family member or a colleague to be your "learner" for the mock lesson. If not, teach to a soft toy; it works surprisingly well.</p></div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Recordings stay on your own device. Nothing is uploaded unless you download a recording and choose to share it.</p></div></div>
+</section>
+
+<!-- 2 -->
+<section class="step" data-short="Teach a word">
+ <h2>Teach a short vowel word</h2>
+ <p class="lead">Every word you teach follows the same three moves: <b>I do</b> (you model), <b>we do</b> (together), <b>you do</b> (the child alone).</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Choose a word from the buttons. The picture and the word appear.</li><li>Press <b>Play the whole script</b>. Listen to each line and watch it light up. Green lines are what you say; purple lines are what the child says; yellow lines are said together.</li><li>Read the grey <i>stage directions</i> under each line: they tell you what to do with your hands and the cards.</li><li>Now press <b>Record</b> and teach the same word out loud, as if a child were beside you. Follow the script; you do not need to read it word for word.</li><li>Play your recording back, then tick every box in <b>Check your recording</b> that is true. Record again if you want to improve.</li></ol></div>
+ <div class="card">
+  <div class="opts" id="tw"></div>
+  <div class="wordpic" id="twpic"></div>
+  <div class="row" style="margin-top:10px"><button class="btn g" id="twplay">Play the whole script</button><button class="btn o" id="twstop">Stop</button></div>
+  <div class="script" id="twscript"></div>
+ </div>
+ <div class="rec" data-rec="teachword" data-max="60"><h3>Your turn: record yourself teaching it</h3></div>
+ <div class="card" style="margin-top:14px"><h3>Check your recording</h3><div class="checks" id="twchk"></div><div class="msg" id="twmsg" aria-live="polite"></div></div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Hold the sounds that can be stretched (s, m, f, a) and keep the bouncy ones short (t, p, b). Never add "uh": say "t", not "tuh".</p></div></div>
+</section>
+
+<!-- 3 -->
+<section class="step" data-short="Correct gently">
+ <h2>Correcting mistakes gently</h2>
+ <p class="lead">A mistake is information, not failure. Use the same four-step routine every time, so the child learns that mistakes are safe.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Read the four steps: Pause, Point, Prompt, Praise. Say them aloud once to remember them.</li><li>Read each child's mistake below.</li><li>Choose the response you think is best. If you choose a weaker one, read why, then try again.</li><li>When you find the best response, read <b>What to say</b>, then press <b>Hear it</b> to listen to the tone of voice. Say it aloud yourself, too.</li></ol></div>
+ <div class="steps4">
+  <div class="p4"><b>1. Pause</b>Wait 3 seconds. Many children self-correct.</div>
+  <div class="p4"><b>2. Point</b>Point to the part of the word that went wrong.</div>
+  <div class="p4"><b>3. Prompt</b>Ask for the sound, then blend again together.</div>
+  <div class="p4"><b>4. Praise</b>Praise the fix, not just the answer.</div>
+ </div>
+ <div class="scen" id="corr"></div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Avoid "No" and "Wrong". "Nearly!" or "Let's check that bit" keeps the child willing to try again.</p></div></div>
+</section>
+
+<!-- 4 -->
+<section class="step" data-short="Blend and segment">
+ <h2>Blending and segmenting demonstrations</h2>
+ <p class="lead">Blending is for reading: sounds in, word out. Segmenting is for spelling: word in, sounds out. Practise demonstrating both until it feels natural.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li><b>Blending:</b> choose a word. Press <b>Next move</b> four times. Each press shows one move of a demonstration: say each sound, say them closer, say them together, then say the word.</li><li>At each move, say the caption aloud yourself and move your hand as described.</li><li><b>Segmenting:</b> press <b>Hear the word</b>. Say the word slowly to yourself, then tap one box for each sound you hear (tap a box again to clear it). Press <b>Check</b>.</li><li>Finally, record yourself demonstrating one word: blend it, then segment it.</li></ol></div>
+ <div class="two">
+  <div class="card">
+   <h3>Blending demonstration</h3>
+   <div class="opts" id="bw"></div>
+   <div class="demo apart" id="bdemo"></div>
+   <div class="cap" id="bcap" aria-live="polite">Press "Next move" to start.</div>
+   <div class="row"><button class="btn g" id="bnext">Next move</button><button class="btn o" id="breset">Start again</button></div>
+  </div>
+  <div class="card">
+   <h3>Segmenting demonstration</h3>
+   <p style="margin:0">Hear the word, then tap one box for each sound you hear.</p>
+   <div class="row" style="margin-top:8px"><button class="btn g" id="shear">Hear the word</button><button class="btn o" id="snew">New word</button></div>
+   <div class="boxes" id="sboxes"></div>
+   <div class="row"><button class="btn" id="scheck">Check</button></div>
+   <div class="msg" id="smsg" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="rec" data-rec="demo" data-max="60"><h3>Record yourself demonstrating one word</h3></div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Make it physical. For blending, sweep your hand left to right under the letters. For segmenting, tap each sound on your arm from shoulder to wrist.</p></div></div>
+</section>
+
+<!-- 5 -->
+<section class="step" data-short="Words to stories">
+ <h2>From words, to sentences, to mini-stories</h2>
+ <p class="lead">Use the same small set of words at three levels. The child meets each word again and again, so reading the story feels like a win, not a test.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Choose a word set from the top row.</li><li><b>1. Words:</b> tap each picture card to hear the word. With a child, they read the word first, then you tap to check.</li><li><b>2. Sentences:</b> press <b>Read to me</b> to hear the sentence with each word lit up, or tap single words.</li><li><b>3. Mini-story:</b> read it yourself first, then press <b>Read to me</b>. With a child, follow the same order: words, sentences, story, on the same day or across three days.</li></ol></div>
+ <div class="card">
+  <div class="opts" id="stset"></div>
+  <div class="lvl" id="stlvl"><button data-l="0" aria-pressed="true">1. Words</button><button data-l="1">2. Sentences</button><button data-l="2">3. Mini-story</button></div>
+  <div id="stbody"></div>
+ </div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Read the story twice: first the child reads, then you read it back with expression and the child joins in. The second reading is for fluency and fun.</p></div></div>
+</section>
+
+<!-- 6 -->
+<section class="step" data-short="Feedback">
+ <h2>Giving feedback in a supportive way</h2>
+ <p class="lead">Good feedback is specific, honest and kind. It tells the child exactly what they did well and one small thing to try next.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Tap a feedback comment, then tap the box it belongs in: specific praise, vague praise, or discouraging.</li><li>Sort all eight. Notice what the specific comments have in common: they name exactly what the child did.</li><li>In <b>Build your own feedback</b>, choose what the child did well and one next step. Press <b>Hear it</b>, then say it aloud in your own voice.</li></ol></div>
+ <div class="card">
+  <h3>Sort the feedback</h3>
+  <div class="pool" id="fpool"></div>
+  <div class="bins" id="fbins"></div>
+  <div class="msg" id="fmsg" aria-live="polite"></div>
+ </div>
+ <div class="card" style="margin-top:16px">
+  <h3>Build your own feedback</h3>
+  <div class="two" style="gap:12px">
+   <label class="field">What the child did well<select id="fb1"><option>you said every sound in the word</option><option>you blended the sounds all by yourself</option><option>you kept your finger under each word</option><option>you fixed that word on your own</option><option>you kept trying when it was tricky</option></select></label>
+   <label class="field">One next step<select id="fb2"><option>let's try saying the sounds a bit faster</option><option>let's look carefully at the middle sound</option><option>let's read the whole sentence again, smoothly</option><option>let's try a new word from the same family</option></select></label>
+  </div>
+  <div class="fb" id="fbout"></div>
+  <div class="row" style="margin-top:10px;justify-content:flex-start"><button class="btn g" id="fbsay">Hear it</button></div>
+ </div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Praise the effort and the strategy ("You sounded it out!"), not the child's cleverness. It builds the habit of trying.</p></div></div>
+</section>
+
+<!-- 7 -->
+<section class="step" data-short="Real-life scenarios">
+ <h2>Real-life scenarios and troubleshooting</h2>
+ <p class="lead">Every teacher meets these moments. Choose what you would do; then read the exact words you could say.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Read each scenario carefully.</li><li>Choose what you would do. If your choice is not the best one, read the explanation and try again.</li><li>When you find the best response, read <b>What to say</b>. Press <b>Hear it</b> and practise saying the words aloud.</li></ol></div>
+ <div class="scen" id="trouble"></div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>When a session goes badly, shorten the next one and start with something the child can already do. Success brings the child back.</p></div></div>
+</section>
+
+<!-- 8 -->
+<section class="step" data-short="Check progress">
+ <h2>Assessing a learner's progress</h2>
+ <p class="lead">A quick check every week or two tells you what to teach next. Track the sounds the child knows, then check a few real words.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Type your learner's name. If you have no learner yet, use an imaginary one to practise.</li><li>Show each sound card to the child. Tap the sound once for <b>Learning</b> (yellow) and twice for <b>Secure</b> (green). Tap again to go back to <b>Not yet</b>.</li><li>Read the summary: it tells you which sounds to teach next.</li><li>Show each word in the word check. Tap ✓ if the child blends and reads it correctly, ✗ if not.</li><li>Press <b>Print or save the progress record</b> to keep a copy for your files. Use <b>Clear for a new learner</b> when you start with someone else.</li></ol></div>
+ <div class="card">
+  <label class="field" style="max-width:420px">Learner's name<input type="text" id="pname" placeholder="For example, Riya"></label>
+  <h3 style="margin-top:14px">Sounds</h3>
+  <div class="legend"><span>Not yet</span><span style="background:#fff4c2;color:#143326">Learning</span><span style="background:#d8f3df;color:#143326">Secure</span></div>
+  <div class="sgrid" id="sgrid"></div>
+  <div class="fb" id="psum" aria-live="polite"></div>
+  <h3 style="margin-top:16px">Word reading check</h3>
+  <p style="margin:0 0 8px">Show each word. Tick if the child reads it correctly by blending; cross if not.</p>
+  <div class="wcheck" id="wcheck"></div>
+  <div class="fb" id="wsum" aria-live="polite"></div>
+  <div class="row" style="margin-top:12px;justify-content:flex-start"><button class="btn g" id="pprint">Print or save the progress record</button><button class="btn o" id="preset">Clear for a new learner</button></div>
+ </div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Only mark a sound as "Secure" when the child knows it quickly, in a new order, on two different days.</p></div></div>
+</section>
+
+<!-- 9 -->
+<section class="step" data-short="Mock lesson">
+ <h2>Your mock teaching session</h2>
+ <p class="lead">Put it all together: plan a 5-minute lesson, teach it to your learner, record it, then reflect.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li><b>Plan:</b> choose a goal and one activity for each part of the lesson. Press <b>Print my plan</b> if you want it on paper beside you.</li><li>Get your materials ready: sound cards, a blending strip or word ladder, and a sentence card. You made these in Lesson 3.</li><li><b>Teach and record:</b> press <b>Record</b> first, then <b>Start the 5-minute timer</b>, and teach your lesson to your learner (or a soft toy).</li><li>When the timer ends, finish your sentence and press <b>Stop</b> on the recorder.</li><li><b>Reflect:</b> play the recording back. Tick each box that is true, and write one thing you will do differently next time.</li><li>If your trainer asks for it, press <b>Download</b> and share the file in this lesson's <b>Discussion</b>.</li></ol></div>
+ <div class="two">
+  <div class="card">
+   <h3>1. Plan</h3>
+   <label class="field">Goal: the child can blend and read<select id="mgoal"><option>4 words with short a</option><option>4 words with short i</option><option>4 words with short o</option><option>4 words in the -at family</option><option>4 words with sh or ch</option></select></label>
+   <label class="field" style="margin-top:8px">Revisit (1 min)<select id="m1"><option>Flash 4 known sound cards</option><option>Quick game: "What's my sound?"</option></select></label>
+   <label class="field" style="margin-top:8px">Teach (1 min)<select id="m2"><option>Model one word: I do, we do, you do</option><option>Show the new sound with a picture</option></select></label>
+   <label class="field" style="margin-top:8px">Practise (2 min)<select id="m3"><option>Blending strips</option><option>Word ladder</option><option>Segment with sound boxes</option></select></label>
+   <label class="field" style="margin-top:8px">Apply (1 min)<select id="m4"><option>Read one mini-sentence card</option><option>Read a three-line mini-story</option></select></label>
+   <div class="row" style="margin-top:12px;justify-content:flex-start"><button class="btn o" id="mprint">Print my plan</button></div>
+  </div>
+  <div class="card">
+   <h3>2. Teach and record</h3>
+   <div class="timer" id="mtimer">5:00</div>
+   <div class="row"><button class="btn g" id="mtgo">Start the 5-minute timer</button><button class="btn o" id="mtstop">Stop</button></div>
+   <div class="rec" data-rec="mock" data-max="330" style="background:var(--bg)"><h3 style="font-size:21px">Recorder (up to 5½ minutes)</h3></div>
+  </div>
+ </div>
+ <div class="card" style="margin-top:16px">
+  <h3>3. Reflect</h3>
+  <div class="checks" id="mchk"></div>
+  <label class="field" style="margin-top:10px">One thing I will do differently next time<textarea id="mnote" rows="2"></textarea></label>
+  <div class="msg" id="mmsg" aria-live="polite"></div>
+ </div>
+ <div class="tip" data-pip><div><b>Teacher's tip</b><p>Listen to your recording once for the child (did they succeed?) and once for yourself (were your sounds clean and your feedback specific?).</p></div></div>
+</section>
+
+<!-- 10 -->
+<section class="step" data-short="How far you've come">
+ <h2>How far have you come?</h2>
+ <p class="lead">On Day 1 you rated yourself on six statements. Rate yourself again now and compare.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Read each statement and choose how true it is for you now.</li><li>The chart below compares your Day 1 rating with today's.</li><li>If you skipped the Day 1 rating, you will see today's rating only.</li></ol></div>
+ <div class="cmp" id="cmp"></div>
+ <div class="card" style="margin-top:16px"><h3>Before and after</h3><div id="cmpres"></div></div>
+</section>
+
+<!-- 11 -->
+<section class="step" data-short="Certificate">
+ <h2>Final check and your certificate</h2>
+ <p class="lead">Six questions on Day 3. Then you are ready to complete the course.</p>
+ <div class="howto"><div class="hh"><b>How to do this step</b><button class="btn o lis">Listen to these instructions</button></div><ol><li>Answer the six questions. If you choose a wrong answer, read the explanation and try again.</li><li>When you have answered all six, your certificate summary appears.</li><li>Press <b>Complete and Continue</b> at the top of this lesson in TrainerCentral to finish the course.</li></ol></div>
+ <div class="scen" id="quiz"></div>
+ <div class="score" id="qscore" aria-live="polite"></div>
+ <div class="cert" id="cert" hidden>
+  <h3>SoundStart Boot Camp Certificate</h3>
+  <p style="margin:4px 0">Well done! Your certificate from The English Mentor, endorsed by Global Assessment Services (GAS), confirms:</p>
+  <ul><li>Completion of the 3-day workshop</li><li>Training in phonics foundations</li><li>Ability to create basic teaching materials</li><li>Practical experience with guided teaching</li></ul>
+  <p style="margin:4px 0;font-weight:700">To finish, press <span style="color:#e2572f">Complete and Continue</span> at the top of this lesson in TrainerCentral.</p>
+ </div>
+</section>
+<div id="printroot"></div>
+
+</main>
+<footer>Created by Dr Maria Mercy Amutha Amalraj for SoundStart Boot Camp, The English Mentor</footer>
+<script>
+{
+const P={
+sheep:'<path d="M8 100 Q60 92 112 100" stroke="#3a9a4f" stroke-width="6" fill="none"/><g fill="#3a3a3a"><rect x="40" y="78" width="6" height="20" rx="2"/><rect x="52" y="80" width="6" height="18" rx="2"/><rect x="66" y="80" width="6" height="18" rx="2"/><rect x="78" y="78" width="6" height="20" rx="2"/></g><g fill="#fff" stroke="#c9c9c9" stroke-width="2"><circle cx="44" cy="64" r="16"/><circle cx="60" cy="56" r="18"/><circle cx="76" cy="64" r="16"/><circle cx="60" cy="72" r="16"/><circle cx="46" cy="74" r="12"/><circle cx="74" cy="74" r="12"/></g><ellipse cx="92" cy="58" rx="10" ry="12" fill="#3a3a3a"/><ellipse cx="86" cy="50" rx="6" ry="3" fill="#3a3a3a" transform="rotate(-30 86 50)"/><circle cx="95" cy="55" r="2" fill="#fff"/>',
+ship:'<path d="M0 96 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 V120 H0Z" fill="#2c7be5"/><path d="M14 76 H106 L94 98 H26Z" fill="#d84a3a"/><rect x="38" y="60" width="44" height="16" rx="2" fill="#fff"/><g fill="#2c7be5"><circle cx="48" cy="68" r="3"/><circle cx="60" cy="68" r="3"/><circle cx="72" cy="68" r="3"/></g><rect x="56" y="38" width="12" height="22" fill="#333"/><rect x="56" y="42" width="12" height="5" fill="#ffd23f"/><circle cx="68" cy="28" r="6" fill="#bbb"/><circle cx="78" cy="20" r="5" fill="#ccc"/>',
+peach:'<path d="M60 30 q2 -10 8 -14" stroke="#6b4423" stroke-width="3" fill="none"/><ellipse cx="74" cy="22" rx="12" ry="5" fill="#3a9a4f" transform="rotate(-25 74 22)"/><circle cx="60" cy="66" r="34" fill="#ffab7a"/><path d="M60 34 Q48 66 60 98" stroke="#e8825a" stroke-width="3" fill="none"/><ellipse cx="46" cy="54" rx="8" ry="12" fill="#fff" opacity=".35"/>',
+pitch:'<rect x="8" y="14" width="104" height="94" rx="14" fill="#4caf50"/><rect x="44" y="18" width="32" height="86" fill="#dcbc7e"/><path d="M40 30 H80 M40 92 H80" stroke="#fff" stroke-width="2"/><g fill="#fff8e6" stroke="#8a5a2b" stroke-width="1"><rect x="53" y="20" width="3" height="12"/><rect x="58.5" y="20" width="3" height="12"/><rect x="64" y="20" width="3" height="12"/><rect x="53" y="88" width="3" height="12"/><rect x="58.5" y="88" width="3" height="12"/><rect x="64" y="88" width="3" height="12"/></g>',
+bean:'<path d="M14 70 Q50 26 104 46 Q104 66 64 80 Q34 90 14 70Z" fill="#6bbf3a" stroke="#4a9a26" stroke-width="2"/><g fill="#9edc6c"><ellipse cx="38" cy="66" rx="9" ry="7"/><ellipse cx="58" cy="60" rx="9" ry="7"/><ellipse cx="78" cy="54" rx="9" ry="7"/></g><path d="M104 46 q8 -6 6 -14" stroke="#4a9a26" stroke-width="3" fill="none"/>',
+bin:'<path d="M34 42 H86 L80 104 H40Z" fill="#5f7d8c"/><path d="M48 50 L50 98 M60 50 V98 M72 50 L70 98" stroke="#4b6573" stroke-width="3"/><rect x="28" y="32" width="64" height="11" rx="4" fill="#455a64"/><rect x="52" y="24" width="16" height="9" rx="3" fill="none" stroke="#455a64" stroke-width="4"/>',
+vest:'<path d="M38 18 H50 Q60 40 70 18 H82 V36 Q94 42 94 56 V104 H26 V56 Q26 42 38 36Z" fill="#3f7fd9"/><path d="M60 40 V104" stroke="#2f62ad" stroke-width="2"/><g fill="#ffd23f"><circle cx="66" cy="56" r="3"/><circle cx="66" cy="72" r="3"/><circle cx="66" cy="88" r="3"/></g>',
+west:'<rect width="120" height="120" rx="14" fill="#ffe2b8"/><circle cx="34" cy="86" r="22" fill="#ff8a3d"/><rect y="86" width="120" height="34" fill="#5cb85c"/><rect x="74" y="34" width="6" height="66" fill="#8a5a2b"/><path d="M104 30 H50 L38 42 L50 54 H104Z" fill="#fff" stroke="#8a5a2b" stroke-width="3"/><text x="74" y="50" text-anchor="middle" font-size="18" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">WEST</text>',
+three:'<path d="M30 64 Q34 90 56 110 M60 60 V110 M90 64 Q86 90 64 110" stroke="#777" stroke-width="2" fill="none"/><ellipse cx="30" cy="42" rx="18" ry="22" fill="#ff6b57"/><ellipse cx="60" cy="36" rx="18" ry="22" fill="#ffd23f"/><ellipse cx="90" cy="42" rx="18" ry="22" fill="#2c7be5"/><text x="60" y="46" text-anchor="middle" font-size="26" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">3</text>',
+tree:'<rect x="52" y="66" width="16" height="44" rx="4" fill="#8a5a2b"/><circle cx="60" cy="40" r="26" fill="#2fa866"/><circle cx="38" cy="56" r="20" fill="#2fa866"/><circle cx="82" cy="56" r="20" fill="#2fa866"/><circle cx="60" cy="62" r="18" fill="#279257"/><circle cx="48" cy="40" r="4" fill="#ff6b57"/><circle cx="74" cy="50" r="4" fill="#ff6b57"/>',
+thank:'<path d="M14 22 H106 Q112 22 112 30 V72 Q112 80 106 80 H48 L30 98 L32 80 H14 Q8 80 8 72 V30 Q8 22 14 22Z" fill="#fff" stroke="#143326" stroke-width="3"/><text x="60" y="48" text-anchor="middle" font-size="19" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">Thank</text><text x="60" y="68" text-anchor="middle" font-size="19" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">you!</text><path d="M96 92 c-6 -8 -16 -2 -8 8 l8 8 l8 -8 c8 -10 -2 -16 -8 -8Z" fill="#ff6b57"/>',
+tank:'<rect x="30" y="86" width="6" height="26" fill="#777"/><rect x="84" y="86" width="6" height="26" fill="#777"/><rect x="24" y="84" width="72" height="6" fill="#888"/><path d="M28 34 Q60 22 92 34 V82 Q60 92 28 82Z" fill="#2b2b2b"/><path d="M28 50 Q60 60 92 50 M28 66 Q60 76 92 66" stroke="#444" stroke-width="3" fill="none"/><ellipse cx="60" cy="30" rx="14" ry="5" fill="#444"/><path d="M92 72 h10 v8" stroke="#2c7be5" stroke-width="4" fill="none"/>',
+tiger:'<circle cx="30" cy="36" r="12" fill="#f58a1f"/><circle cx="90" cy="36" r="12" fill="#f58a1f"/><circle cx="30" cy="36" r="6" fill="#ffd9b0"/><circle cx="90" cy="36" r="6" fill="#ffd9b0"/><circle cx="60" cy="64" r="38" fill="#f58a1f"/><ellipse cx="60" cy="80" rx="22" ry="16" fill="#fff4e6"/><path d="M60 30 v12 M48 32 l3 10 M72 32 l-3 10 M22 60 h12 M22 70 h10 M98 60 h-12 M98 70 h-10" stroke="#2b2b2b" stroke-width="4" stroke-linecap="round"/><circle cx="46" cy="58" r="5" fill="#2b2b2b"/><circle cx="74" cy="58" r="5" fill="#2b2b2b"/><path d="M54 72 h12 l-6 7Z" fill="#2b2b2b"/>',
+banana:'<path d="M22 34 Q30 98 102 88 Q104 80 96 80 Q44 82 36 32Z" fill="#ffd23f" stroke="#d4a90a" stroke-width="2"/><path d="M22 34 l-4 -8 l12 2Z" fill="#6b4423"/><path d="M40 54 Q54 78 88 82" stroke="#e8be1c" stroke-width="2" fill="none"/>',
+elephant:'<ellipse cx="68" cy="66" rx="34" ry="24" fill="#9aa5ae"/><g fill="#8a959e"><rect x="44" y="80" width="11" height="24" rx="4"/><rect x="60" y="82" width="11" height="22" rx="4"/><rect x="78" y="82" width="11" height="22" rx="4"/><rect x="90" y="78" width="10" height="24" rx="4"/></g><circle cx="38" cy="54" r="20" fill="#9aa5ae"/><ellipse cx="48" cy="52" rx="13" ry="18" fill="#b8c2ca"/><path d="M24 62 Q16 82 26 96 Q30 98 32 94 Q24 82 32 68Z" fill="#9aa5ae"/><circle cx="32" cy="48" r="3" fill="#2b2b2b"/><path d="M102 64 q8 6 4 16" stroke="#8a959e" stroke-width="3" fill="none"/>',
+computer:'<rect x="18" y="18" width="84" height="58" rx="6" fill="#37474f"/><rect x="24" y="24" width="72" height="46" rx="3" fill="#81d4fa"/><path d="M34 36 h30 M34 46 h44 M34 56 h22" stroke="#fff" stroke-width="4" stroke-linecap="round"/><rect x="54" y="76" width="12" height="12" fill="#546e7a"/><rect x="40" y="88" width="40" height="5" rx="2" fill="#546e7a"/><rect x="22" y="98" width="76" height="12" rx="3" fill="#cfd8dc"/>',
+butterfly:'<ellipse cx="38" cy="44" rx="24" ry="20" fill="#9b5de5"/><ellipse cx="82" cy="44" rx="24" ry="20" fill="#9b5de5"/><ellipse cx="42" cy="78" rx="17" ry="15" fill="#ff6b9a"/><ellipse cx="78" cy="78" rx="17" ry="15" fill="#ff6b9a"/><circle cx="36" cy="42" r="7" fill="#ffd23f"/><circle cx="84" cy="42" r="7" fill="#ffd23f"/><ellipse cx="60" cy="60" rx="5" ry="30" fill="#3a2a4a"/><path d="M58 32 Q50 16 44 14 M62 32 Q70 16 76 14" stroke="#3a2a4a" stroke-width="3" fill="none"/>',
+tomato:'<circle cx="60" cy="68" r="36" fill="#e53935"/><path d="M60 34 l-8 -8 l2 10 l-14 -2 l10 8 l-8 8 l18 -8 l18 8 l-8 -8 l10 -8 l-14 2 l2 -10Z" fill="#2fa866"/><path d="M60 26 v-10" stroke="#2fa866" stroke-width="4" stroke-linecap="round"/><ellipse cx="44" cy="56" rx="7" ry="11" fill="#fff" opacity=".3"/>'
+};
+Object.assign(P,{
+feet:'<g fill="#c98a5b"><ellipse cx="42" cy="72" rx="14" ry="26"/><ellipse cx="80" cy="66" rx="14" ry="26"/><circle cx="32" cy="40" r="5"/><circle cx="40" cy="36" r="4.5"/><circle cx="48" cy="37" r="4"/><circle cx="54" cy="41" r="3.5"/><circle cx="90" cy="34" r="5"/><circle cx="82" cy="30" r="4.5"/><circle cx="74" cy="31" r="4"/><circle cx="68" cy="35" r="3.5"/></g>',
+heel:'<path d="M16 76 Q22 56 50 60 L84 40 Q100 34 104 48 L104 62 Q90 62 78 70 L40 86 L22 86Z" fill="#e53935"/><path d="M98 62 L96 104 L102 104 L104 62Z" fill="#b71c1c"/><path d="M18 84 H44" stroke="#b71c1c" stroke-width="5"/>',
+hill:'<rect width="120" height="120" rx="14" fill="#e2f3ff"/><circle cx="94" cy="28" r="12" fill="#ffd23f"/><path d="M0 108 Q46 20 120 96 V120 H0Z" fill="#3a9a4f"/><path d="M40 70 l6 -10 l6 10Z" fill="#2f7a3a"/>',
+seat:'<rect x="34" y="20" width="52" height="40" rx="8" fill="#8a5a2b"/><rect x="28" y="60" width="64" height="12" rx="4" fill="#a86d43"/><g fill="#6b4423"><rect x="32" y="72" width="7" height="34"/><rect x="81" y="72" width="7" height="34"/></g>',
+vet:'<ellipse cx="34" cy="50" rx="12" ry="22" fill="#7a4e2d"/><ellipse cx="86" cy="50" rx="12" ry="22" fill="#7a4e2d"/><circle cx="60" cy="56" r="28" fill="#c58b55"/><ellipse cx="60" cy="70" rx="14" ry="10" fill="#f1d6b8"/><circle cx="50" cy="50" r="4" fill="#2b2b2b"/><circle cx="70" cy="50" r="4" fill="#2b2b2b"/><ellipse cx="60" cy="64" rx="6" ry="4" fill="#2b2b2b"/><circle cx="92" cy="94" r="16" fill="#fff" stroke="#d62f2f" stroke-width="3"/><path d="M92 84 V104 M82 94 H102" stroke="#d62f2f" stroke-width="6"/>',
+wet:'<path d="M14 60 Q60 4 106 60Z" fill="#2c7be5"/><path d="M60 60 V98 q0 10 -10 8" stroke="#143326" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#5bb4f5"><path d="M20 76 q4 8 0 10 q-4 -2 0 -10Z"/><path d="M90 80 q4 8 0 10 q-4 -2 0 -10Z"/><path d="M104 96 q4 8 0 10 q-4 -2 0 -10Z"/><path d="M30 100 q4 8 0 10 q-4 -2 0 -10Z"/><path d="M76 20 q4 8 0 10 q-4 -2 0 -10Z"/></g>',
+tin:'<ellipse cx="60" cy="30" rx="30" ry="8" fill="#cfd8dc"/><rect x="30" y="30" width="60" height="64" fill="#b0bec5"/><ellipse cx="60" cy="94" rx="30" ry="8" fill="#90a4ae"/><rect x="30" y="46" width="60" height="30" fill="#ff6b57"/><path d="M30 30 Q60 38 90 30" stroke="#90a4ae" stroke-width="2" fill="none"/>',
+thick:'<rect x="22" y="30" width="76" height="62" rx="6" fill="#2c7be5"/><rect x="26" y="34" width="68" height="54" fill="#fffdf6"/><path d="M26 42 H94 M26 50 H94 M26 58 H94 M26 66 H94 M26 74 H94 M26 82 H94" stroke="#d5d0c0" stroke-width="2"/><rect x="22" y="22" width="76" height="12" rx="4" fill="#1e5fb8"/>',
+tick:'<rect x="18" y="18" width="84" height="84" rx="16" fill="#e3f7e8" stroke="#2fa866" stroke-width="4"/><path d="M34 62 L52 80 L88 40" stroke="#2fa866" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+sip:'<path d="M66 18 L58 50" stroke="#ff6b57" stroke-width="5" stroke-linecap="round"/><path d="M36 46 H84 L78 104 H42Z" fill="#ffd9b0" stroke="#e8a35a" stroke-width="3"/><path d="M38 60 H82" stroke="#ff9f1c" stroke-width="10"/>',
+sheet:'<path d="M28 14 H76 L94 32 V106 H28Z" fill="#fff" stroke="#9aa5ae" stroke-width="3"/><path d="M76 14 V32 H94" fill="#e8edf0" stroke="#9aa5ae" stroke-width="3"/><path d="M38 46 H84 M38 58 H84 M38 70 H84 M38 82 H70" stroke="#b8c2ca" stroke-width="3"/>',
+sock:'<path d="M44 12 H76 V64 Q76 70 82 74 L100 86 Q108 96 98 104 Q90 110 78 104 L48 86 Q42 82 44 74Z" fill="#9b5de5"/><path d="M44 24 H76 M44 36 H76" stroke="#ffd23f" stroke-width="6"/><path d="M44 12 H76 V20 H44Z" fill="#7b3fc4"/>',
+shock:'<path d="M60 12 L110 100 H10Z" fill="#ffd23f" stroke="#143326" stroke-width="5" stroke-linejoin="round"/><path d="M64 34 L46 70 H60 L52 92 L76 56 H62Z" fill="#143326"/>',
+shell:'<path d="M60 102 L18 52 Q20 20 60 14 Q100 20 102 52Z" fill="#ffb38a" stroke="#e07b4f" stroke-width="3"/><path d="M60 102 L34 30 M60 102 L48 18 M60 102 L60 14 M60 102 L72 18 M60 102 L86 30" stroke="#e07b4f" stroke-width="3"/><rect x="48" y="98" width="24" height="10" rx="4" fill="#e07b4f"/>',
+fan:'<rect x="57" y="4" width="6" height="34" fill="#777"/><circle cx="60" cy="50" r="12" fill="#5f7d8c"/><g fill="#9aa5ae"><path d="M60 50 L18 38 Q10 46 18 52Z"/><path d="M60 50 L96 76 Q92 86 84 82Z"/><path d="M60 50 L70 102 Q60 106 56 98Z"/></g><circle cx="60" cy="50" r="6" fill="#455a64"/>',
+pan:'<rect x="78" y="56" width="40" height="10" rx="5" fill="#6b4423"/><ellipse cx="46" cy="62" rx="40" ry="26" fill="#37474f"/><ellipse cx="46" cy="58" rx="32" ry="18" fill="#546e7a"/>',
+fin:'<path d="M0 84 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 V120 H0Z" fill="#2c7be5"/><path d="M40 84 Q58 46 76 22 Q74 60 86 84Z" fill="#78909c"/>',
+pin:'<ellipse cx="60" cy="34" rx="24" ry="10" fill="#e53935"/><rect x="48" y="34" width="24" height="22" fill="#e53935"/><ellipse cx="60" cy="58" rx="20" ry="7" fill="#c62828"/><path d="M60 64 V108" stroke="#9aa5ae" stroke-width="4" stroke-linecap="round"/>',
+four:'<text x="60" y="78" text-anchor="middle" font-size="76" font-weight="800" fill="#2c7be5" font-family="Baloo 2,sans-serif">4</text><g fill="#ff6b57"><circle cx="24" cy="104" r="6"/><circle cx="48" cy="104" r="6"/><circle cx="72" cy="104" r="6"/><circle cx="96" cy="104" r="6"/></g>',
+pour:'<path d="M20 20 H58 L54 50 Q40 62 26 50Z" fill="#cfd8dc" stroke="#78909c" stroke-width="3" transform="rotate(30 40 40)"/><path d="M62 52 Q70 66 70 82" stroke="#5bb4f5" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M52 78 H90 L86 108 H56Z" fill="#e2f3ff" stroke="#78909c" stroke-width="3"/><rect x="56" y="92" width="30" height="14" fill="#5bb4f5"/>',
+pen:'<g transform="rotate(-40 60 60)"><rect x="24" y="52" width="66" height="16" rx="4" fill="#2c7be5"/><path d="M90 52 L106 60 L90 68Z" fill="#ffd9b0"/><path d="M100 57 L106 60 L100 63Z" fill="#143326"/><rect x="18" y="50" width="22" height="20" rx="4" fill="#1e5fb8"/></g>',
+band:'<ellipse cx="60" cy="60" rx="42" ry="24" fill="none" stroke="#c98a5b" stroke-width="8"/><ellipse cx="60" cy="60" rx="42" ry="24" fill="none" stroke="#e8b48a" stroke-width="3"/>',
+bend:'<path d="M60 8 L112 60 L60 112 L8 60Z" fill="#ffd23f" stroke="#143326" stroke-width="4"/><path d="M50 88 V70 Q50 56 64 52 L70 50" stroke="#143326" stroke-width="7" fill="none"/><path d="M66 40 L82 48 L68 60Z" fill="#143326"/>',
+sad:'<circle cx="60" cy="60" r="44" fill="#ffd23f"/><circle cx="44" cy="50" r="5" fill="#143326"/><circle cx="76" cy="50" r="5" fill="#143326"/><path d="M40 86 Q60 70 80 86" stroke="#143326" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M78 60 q5 10 0 13 q-5 -3 0 -13Z" fill="#5bb4f5"/>',
+said:'<path d="M14 22 H106 Q112 22 112 30 V72 Q112 80 106 80 H48 L30 98 L32 80 H14 Q8 80 8 72 V30 Q8 22 14 22Z" fill="#fff" stroke="#143326" stroke-width="3"/><text x="60" y="58" text-anchor="middle" font-size="24" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">Hello!</text>',
+cut:'<rect x="10" y="66" width="100" height="40" fill="#fff" stroke="#9aa5ae" stroke-width="2"/><path d="M10 86 H110" stroke="#9aa5ae" stroke-width="3" stroke-dasharray="6 5"/><circle cx="30" cy="30" r="12" fill="none" stroke="#e53935" stroke-width="6"/><circle cx="30" cy="62" r="12" fill="none" stroke="#e53935" stroke-width="6"/><path d="M40 36 L86 84 M40 56 L86 88" stroke="#78909c" stroke-width="6" stroke-linecap="round"/>',
+cart:'<path d="M14 52 H92 L86 80 H22Z" fill="#a86d43"/><path d="M92 54 L114 40" stroke="#6b4423" stroke-width="6" stroke-linecap="round"/><circle cx="38" cy="88" r="16" fill="none" stroke="#6b4423" stroke-width="6"/><circle cx="76" cy="88" r="16" fill="none" stroke="#6b4423" stroke-width="6"/><path d="M38 72 V104 M22 88 H54 M76 72 V104 M60 88 H92" stroke="#6b4423" stroke-width="3"/>',
+hut:'<path d="M10 58 L60 16 L110 58Z" fill="#d9a441"/><path d="M14 56 L60 20 M24 58 L60 28 M96 58 L60 28 M106 56 L60 20" stroke="#b07f25" stroke-width="2"/><rect x="22" y="58" width="76" height="48" fill="#c98a5b"/><rect x="50" y="72" width="20" height="34" fill="#6b4423"/>',
+heart:'<path d="M60 104 L18 60 Q4 40 20 26 Q38 12 60 34 Q82 12 100 26 Q116 40 102 60Z" fill="#e53935"/><ellipse cx="38" cy="40" rx="8" ry="5" fill="#fff" opacity=".35" transform="rotate(-30 38 40)"/>',
+cup:'<ellipse cx="60" cy="98" rx="44" ry="8" fill="#cfd8dc"/><path d="M26 44 H86 Q84 92 56 94 Q28 92 26 44Z" fill="#fff" stroke="#9aa5ae" stroke-width="3"/><path d="M86 54 Q104 54 100 70 Q96 80 82 78" stroke="#9aa5ae" stroke-width="5" fill="none"/><path d="M28 50 H84" stroke="#a86d43" stroke-width="8"/><path d="M46 34 q-4 -8 2 -14 M62 32 q-4 -8 2 -14" stroke="#b0bec5" stroke-width="3" fill="none"/>',
+carp:'<path d="M14 60 Q46 26 84 60 Q46 94 14 60Z" fill="#ff9f1c"/><path d="M82 60 L108 40 L102 60 L108 80Z" fill="#f57c00"/><circle cx="32" cy="56" r="4" fill="#143326"/><path d="M44 46 Q50 60 44 74 M56 44 Q62 60 56 76" stroke="#f57c00" stroke-width="3" fill="none"/>',
+pull:'<rect x="70" y="50" width="42" height="42" rx="4" fill="#a86d43"/><path d="M70 70 Q44 64 24 72" stroke="#c9a35a" stroke-width="6" fill="none"/><path d="M38 40 H12 M12 40 L22 32 M12 40 L22 48" stroke="#e53935" stroke-width="5" stroke-linecap="round"/>',
+pool:'<rect x="8" y="44" width="104" height="56" rx="8" fill="#5bb4f5" stroke="#9aa5ae" stroke-width="4"/><path d="M16 64 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0 M16 80 q8 -5 16 0 t16 0 t16 0 t16 0 t16 0" stroke="#fff" stroke-width="3" fill="none"/><path d="M92 20 V60 M104 20 V60 M92 30 H104 M92 42 H104" stroke="#78909c" stroke-width="4"/>',
+full:'<path d="M34 16 H86 L80 106 H40Z" fill="#e2f3ff" stroke="#78909c" stroke-width="3"/><path d="M35 22 H85 L80 104 H40Z" fill="#5bb4f5"/><path d="M42 30 V90" stroke="#fff" stroke-width="4" opacity=".6"/>',
+pot:'<ellipse cx="60" cy="36" rx="34" ry="8" fill="#455a64"/><rect x="54" y="22" width="12" height="8" rx="3" fill="#455a64"/><path d="M24 40 H96 Q100 96 60 100 Q20 96 24 40Z" fill="#9aa5ae"/><path d="M20 48 H8 M100 48 H112" stroke="#455a64" stroke-width="6" stroke-linecap="round"/>',
+port:'<rect width="120" height="120" rx="14" fill="#e2f3ff"/><path d="M0 92 H120 V120 H0Z" fill="#2c7be5"/><rect x="70" y="76" width="50" height="16" fill="#9aa5ae"/><path d="M84 76 V16 M84 20 H40 M48 20 V44" stroke="#ff9f1c" stroke-width="5"/><rect x="38" y="44" width="20" height="14" fill="#e53935"/><path d="M14 80 H62 L56 92 H20Z" fill="#143326"/>',
+day:'<rect width="120" height="120" rx="14" fill="#bfe6ff"/><circle cx="60" cy="54" r="22" fill="#ffd23f"/><g stroke="#ffb300" stroke-width="5" stroke-linecap="round"><path d="M60 16 V24 M60 84 V92 M22 54 H30 M90 54 H98 M33 27 L39 33 M81 75 L87 81 M87 27 L81 33 M39 75 L33 81"/></g><path d="M0 104 Q60 88 120 104 V120 H0Z" fill="#3a9a4f"/>',
+den:'<rect width="120" height="120" rx="14" fill="#e2f3ff"/><path d="M4 110 Q14 30 60 24 Q106 30 116 110Z" fill="#9aa5ae"/><path d="M34 110 Q38 64 60 60 Q82 64 86 110Z" fill="#37474f"/><path d="M0 110 H120 V120 H0Z" fill="#3a9a4f"/>'
+});
+Object.assign(P,{
+cat:'<path d="M28 44 L34 14 L52 34Z M92 44 L86 14 L68 34Z" fill="#f58a1f"/><circle cx="60" cy="64" r="36" fill="#f58a1f"/><circle cx="46" cy="58" r="5" fill="#143326"/><circle cx="74" cy="58" r="5" fill="#143326"/><path d="M55 70 h10 l-5 6Z" fill="#e5547a"/><path d="M16 66 H42 M16 76 H42 M78 66 H104 M78 76 H104" stroke="#143326" stroke-width="2"/>',
+hat:'<ellipse cx="60" cy="84" rx="50" ry="14" fill="#c98a2b"/><path d="M32 84 Q32 34 60 32 Q88 34 88 84Z" fill="#e0a84a"/><rect x="32" y="66" width="56" height="10" fill="#e53935"/>',
+bat:'<g transform="rotate(-35 60 60)"><rect x="52" y="6" width="16" height="34" rx="5" fill="#2b2b2b"/><path d="M48 40 H72 L74 112 Q60 118 46 112Z" fill="#e8c27a" stroke="#c9a35a" stroke-width="2"/></g><circle cx="96" cy="94" r="11" fill="#d32f2f"/><path d="M88 90 Q96 96 104 90" stroke="#fff" stroke-width="2" fill="none"/>',
+mat:'<rect x="10" y="38" width="100" height="50" rx="6" fill="#8d6e63"/><rect x="16" y="44" width="88" height="38" rx="4" fill="#a1887f"/><text x="60" y="70" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" font-family="Baloo 2,sans-serif">WELCOME</text>',
+rat:'<path d="M96 76 Q112 96 92 104 Q74 110 70 100" stroke="#9aa5ae" stroke-width="4" fill="none"/><ellipse cx="62" cy="74" rx="34" ry="22" fill="#9aa5ae"/><circle cx="34" cy="62" r="18" fill="#9aa5ae"/><circle cx="30" cy="44" r="9" fill="#c4ccd2"/><circle cx="26" cy="60" r="3" fill="#143326"/><circle cx="16" cy="66" r="3" fill="#e5547a"/>',
+win:'<path d="M36 20 H84 V44 Q84 70 60 72 Q36 70 36 44Z" fill="#ffc107"/><path d="M36 28 Q16 28 20 44 Q24 56 38 56 M84 28 Q104 28 100 44 Q96 56 82 56" stroke="#ffc107" stroke-width="6" fill="none"/><rect x="54" y="72" width="12" height="16" fill="#e0a800"/><rect x="38" y="88" width="44" height="14" rx="3" fill="#8a5a2b"/>',
+hot:'<path d="M60 12 Q86 44 80 70 Q76 96 60 100 Q44 96 40 70 Q36 50 52 34 Q52 52 60 56 Q58 36 60 12Z" fill="#ff7043"/><path d="M60 52 Q74 72 68 86 Q64 96 60 96 Q54 96 52 86 Q50 74 60 52Z" fill="#ffd23f"/>',
+cot:'<rect x="14" y="50" width="92" height="40" fill="none" stroke="#a86d43" stroke-width="5"/><path d="M26 50 V90 M38 50 V90 M50 50 V90 M62 50 V90 M74 50 V90 M86 50 V90 M98 50 V90" stroke="#a86d43" stroke-width="3"/><path d="M14 40 V104 M106 40 V104" stroke="#8a5a2b" stroke-width="7"/><rect x="18" y="80" width="84" height="10" fill="#bfe6ff"/>',
+bug:'<circle cx="60" cy="34" r="12" fill="#2b2b2b"/><path d="M54 24 Q48 12 42 12 M66 24 Q72 12 78 12" stroke="#2b2b2b" stroke-width="3" fill="none"/><ellipse cx="60" cy="68" rx="36" ry="34" fill="#e53935"/><path d="M60 34 V102" stroke="#2b2b2b" stroke-width="3"/><g fill="#2b2b2b"><circle cx="42" cy="56" r="7"/><circle cx="78" cy="56" r="7"/><circle cx="40" cy="82" r="6"/><circle cx="80" cy="82" r="6"/></g>',
+mug:'<rect x="26" y="30" width="56" height="70" rx="8" fill="#2c7be5"/><path d="M82 44 Q104 44 102 64 Q100 82 82 82" stroke="#2c7be5" stroke-width="8" fill="none"/><circle cx="54" cy="64" r="12" fill="#fff" opacity=".9"/><path d="M48 64 l4 4 l8 -8" stroke="#2c7be5" stroke-width="3" fill="none"/><path d="M42 22 q-4 -8 2 -14 M60 22 q-4 -8 2 -14" stroke="#b0bec5" stroke-width="3" fill="none"/>',
+rug:'<ellipse cx="60" cy="64" rx="52" ry="32" fill="#9b5de5"/><ellipse cx="60" cy="64" rx="38" ry="22" fill="#ffd23f"/><ellipse cx="60" cy="64" rx="22" ry="12" fill="#ff6b57"/>',
+jug:'<path d="M40 30 H80 L76 40 Q92 56 88 82 Q84 104 60 104 Q36 104 32 82 Q28 56 44 40Z" fill="#5bb4f5" stroke="#2c7be5" stroke-width="3"/><path d="M40 30 L30 22" stroke="#2c7be5" stroke-width="5" stroke-linecap="round"/><path d="M86 50 Q104 54 100 72 Q96 86 84 86" stroke="#2c7be5" stroke-width="6" fill="none"/>',
+ten:'<text x="60" y="72" text-anchor="middle" font-size="62" font-weight="800" fill="#2c7be5" font-family="Baloo 2,sans-serif">10</text><g fill="#ff6b57"><circle cx="20" cy="92" r="5"/><circle cx="40" cy="92" r="5"/><circle cx="60" cy="92" r="5"/><circle cx="80" cy="92" r="5"/><circle cx="100" cy="92" r="5"/><circle cx="20" cy="106" r="5"/><circle cx="40" cy="106" r="5"/><circle cx="60" cy="106" r="5"/><circle cx="80" cy="106" r="5"/><circle cx="100" cy="106" r="5"/></g>',
+hen:'<ellipse cx="64" cy="72" rx="38" ry="28" fill="#fff" stroke="#d9cbb8" stroke-width="3"/><circle cx="34" cy="44" r="16" fill="#fff" stroke="#d9cbb8" stroke-width="3"/><path d="M26 30 q4 -10 8 0 q4 -10 8 0" fill="#e53935"/><path d="M18 46 L8 50 L18 54Z" fill="#ff9f1c"/><circle cx="30" cy="42" r="3" fill="#143326"/><path d="M100 60 Q114 50 108 74" fill="#fff" stroke="#d9cbb8" stroke-width="3"/><path d="M54 100 V112 M72 100 V112" stroke="#ff9f1c" stroke-width="4"/>',
+cap:'<path d="M22 72 Q22 30 62 30 Q100 30 100 72Z" fill="#2c7be5"/><path d="M60 72 H112 Q112 84 90 84 H60Z" fill="#1e5fb8"/><circle cx="62" cy="30" r="5" fill="#ffd23f"/>',
+map:'<path d="M10 28 L42 18 L78 28 L110 18 V92 L78 102 L42 92 L10 102Z" fill="#ffe2b8" stroke="#c9a35a" stroke-width="3"/><path d="M42 18 V92 M78 28 V102" stroke="#c9a35a" stroke-width="2"/><path d="M22 80 Q40 60 58 70 T92 44" stroke="#e53935" stroke-width="3" stroke-dasharray="5 5" fill="none"/><path d="M86 38 l10 10 M96 38 l-10 10" stroke="#e53935" stroke-width="4"/>',
+tap:'<rect x="10" y="30" width="20" height="40" rx="4" fill="#9aa5ae"/><path d="M30 42 H76 Q90 42 90 56 V64" stroke="#9aa5ae" stroke-width="14" fill="none"/><rect x="44" y="20" width="12" height="16" fill="#78909c"/><rect x="34" y="14" width="32" height="8" rx="4" fill="#e53935"/><path d="M90 76 q6 10 0 14 q-6 -4 0 -14Z" fill="#5bb4f5"/><path d="M90 98 q5 8 0 11 q-5 -3 0 -11Z" fill="#5bb4f5"/>',
+cape:'<path d="M42 18 H78 L108 104 Q60 92 12 104Z" fill="#e53935"/><path d="M40 18 Q60 30 80 18" stroke="#ffd23f" stroke-width="5" fill="none"/>',
+kit:'<rect x="16" y="38" width="88" height="62" rx="10" fill="#e53935"/><path d="M44 38 V26 H76 V38" stroke="#b71c1c" stroke-width="6" fill="none"/><rect x="53" y="50" width="14" height="38" rx="2" fill="#fff"/><rect x="41" y="62" width="38" height="14" rx="2" fill="#fff"/>',
+kite:'<path d="M60 10 L96 48 L60 86 L24 48Z" fill="#ff9f1c"/><path d="M60 10 L96 48 H60Z" fill="#ff6b9a"/><path d="M60 86 L24 48 H60Z" fill="#2c7be5"/><path d="M60 86 Q74 96 58 104 T66 118" stroke="#78909c" stroke-width="2.5" fill="none"/><path d="M62 98 l8 -4 M58 110 l-8 -2" stroke="#ffd23f" stroke-width="4"/>',
+cub:'<circle cx="32" cy="36" r="13" fill="#8a5a2b"/><circle cx="88" cy="36" r="13" fill="#8a5a2b"/><circle cx="60" cy="64" r="36" fill="#a86d43"/><ellipse cx="60" cy="76" rx="16" ry="12" fill="#e8c9a0"/><circle cx="46" cy="58" r="4.5" fill="#143326"/><circle cx="74" cy="58" r="4.5" fill="#143326"/><ellipse cx="60" cy="72" rx="6" ry="4" fill="#143326"/>',
+cube:'<path d="M60 16 L102 38 L60 60 L18 38Z" fill="#81d4fa"/><path d="M18 38 L60 60 V104 L18 82Z" fill="#2c7be5"/><path d="M102 38 L60 60 V104 L102 82Z" fill="#1e5fb8"/>',
+tape:'<circle cx="54" cy="64" r="38" fill="#ffd23f"/><circle cx="54" cy="64" r="16" fill="#fff" stroke="#e0a800" stroke-width="3"/><path d="M90 76 L112 70 L114 84 L88 90Z" fill="#ffe680"/>',
+pine:'<rect x="54" y="88" width="12" height="22" fill="#8a5a2b"/><path d="M60 10 L86 46 H72 L94 72 H76 L100 94 H20 L44 72 H26 L48 46 H34Z" fill="#2f8a43"/>',
+cane:'<path d="M74 112 V40 Q74 18 54 18 Q34 18 34 38" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M74 112 V40 Q74 18 54 18 Q34 18 34 38" stroke="#e53935" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="10 10"/>'
+});
+P.can=P.tin;
+Object.assign(P,{
+bag:'<path d="M34 34 Q34 14 60 14 Q86 14 86 34" stroke="#1e5fb8" stroke-width="7" fill="none"/><rect x="24" y="32" width="72" height="76" rx="14" fill="#2c7be5"/><rect x="36" y="64" width="48" height="30" rx="6" fill="#1e5fb8"/><rect x="52" y="60" width="16" height="8" rx="3" fill="#ffd23f"/>',
+bed:'<rect x="10" y="40" width="10" height="62" fill="#8a5a2b"/><rect x="100" y="58" width="10" height="44" fill="#8a5a2b"/><rect x="18" y="66" width="86" height="20" fill="#a86d43"/><rect x="18" y="56" width="86" height="14" rx="4" fill="#9b5de5"/><rect x="22" y="44" width="26" height="14" rx="6" fill="#fff"/>',
+bear:'<circle cx="34" cy="32" r="14" fill="#8a5a2b"/><circle cx="86" cy="32" r="14" fill="#8a5a2b"/><circle cx="60" cy="62" r="40" fill="#8a5a2b"/><ellipse cx="60" cy="76" rx="18" ry="14" fill="#d9b07f"/><circle cx="46" cy="54" r="5" fill="#143326"/><circle cx="74" cy="54" r="5" fill="#143326"/><ellipse cx="60" cy="70" rx="7" ry="5" fill="#143326"/>',
+pear:'<path d="M60 22 q4 -10 10 -12" stroke="#6b4423" stroke-width="4" fill="none"/><ellipse cx="72" cy="16" rx="9" ry="4" fill="#3a9a4f"/><path d="M60 24 Q46 26 46 46 Q46 56 36 70 Q26 88 40 102 Q60 116 80 102 Q94 88 84 70 Q74 56 74 46 Q74 26 60 24Z" fill="#b5d334"/>',
+bee:'<ellipse cx="44" cy="34" rx="16" ry="20" fill="#e2f3ff" stroke="#9ecbe8" stroke-width="2"/><ellipse cx="76" cy="34" rx="16" ry="20" fill="#e2f3ff" stroke="#9ecbe8" stroke-width="2"/><ellipse cx="60" cy="72" rx="36" ry="26" fill="#ffd23f"/><path d="M44 50 V94 M60 46 V98 M76 50 V94" stroke="#2b2b2b" stroke-width="8"/><circle cx="26" cy="66" r="4" fill="#2b2b2b"/>',
+pea:'<path d="M10 64 Q60 26 110 56 Q100 84 60 86 Q24 88 10 64Z" fill="#4a9a26"/><g fill="#8fd35c"><circle cx="34" cy="64" r="11"/><circle cx="58" cy="60" r="11"/><circle cx="82" cy="60" r="11"/></g>',
+van:'<path d="M10 40 H80 L106 64 V90 H10Z" fill="#2fa866"/><rect x="20" y="50" width="24" height="16" rx="3" fill="#e2f3ff"/><path d="M80 48 L98 64 H80Z" fill="#e2f3ff"/><circle cx="34" cy="92" r="11" fill="#2b2b2b"/><circle cx="86" cy="92" r="11" fill="#2b2b2b"/>',
+vine:'<path d="M20 20 Q60 10 100 24" stroke="#6b4423" stroke-width="5" fill="none"/><ellipse cx="88" cy="34" rx="14" ry="9" fill="#3a9a4f"/><g fill="#7b3fc4"><circle cx="50" cy="40" r="9"/><circle cx="66" cy="40" r="9"/><circle cx="42" cy="56" r="9"/><circle cx="58" cy="56" r="9"/><circle cx="74" cy="56" r="9"/><circle cx="50" cy="72" r="9"/><circle cx="66" cy="72" r="9"/><circle cx="58" cy="88" r="9"/></g>',
+chip:'<path d="M18 62 Q22 30 62 26 Q102 28 104 58 Q100 92 60 96 Q20 94 18 62Z" fill="#f4c542" stroke="#d9a520" stroke-width="3"/><g fill="#d9a520"><circle cx="44" cy="52" r="3"/><circle cx="70" cy="46" r="3"/><circle cx="80" cy="70" r="3"/><circle cx="52" cy="76" r="3"/></g>',
+shop:'<rect x="16" y="46" width="88" height="62" fill="#fff4d6"/><path d="M10 46 L18 24 H102 L110 46Z" fill="#e53935"/><path d="M24 24 L20 46 M44 24 L42 46 M64 24 V46 M84 24 L86 46" stroke="#fff" stroke-width="5"/><rect x="26" y="60" width="30" height="26" fill="#81d4fa"/><rect x="66" y="60" width="26" height="48" fill="#8a5a2b"/>',
+rock:'<path d="M12 96 L28 50 L56 34 L90 42 L108 96Z" fill="#9aa5ae"/><path d="M28 50 L56 34 L60 62 L12 96Z" fill="#b8c2ca"/>',
+lock:'<path d="M40 54 V38 Q40 18 60 18 Q80 18 80 38 V54" stroke="#9aa5ae" stroke-width="9" fill="none"/><rect x="28" y="52" width="64" height="54" rx="10" fill="#ffc107"/><circle cx="60" cy="74" r="7" fill="#2b2b2b"/><rect x="57" y="76" width="6" height="14" fill="#2b2b2b"/>',
+rake:'<path d="M60 10 V80" stroke="#8a5a2b" stroke-width="7"/><path d="M26 82 H94" stroke="#78909c" stroke-width="7"/><path d="M30 82 V106 M42 82 V106 M54 82 V106 M66 82 V106 M78 82 V106 M90 82 V106" stroke="#78909c" stroke-width="4"/>',
+lake:'<rect width="120" height="120" rx="14" fill="#bfe6ff"/><path d="M0 60 L30 30 L52 52 L76 24 L120 64 V120 H0Z" fill="#78909c"/><ellipse cx="60" cy="88" rx="56" ry="20" fill="#2c7be5"/><path d="M30 86 h16 M66 94 h18" stroke="#fff" stroke-width="3"/>',
+right:'<path d="M14 50 H70 V28 L108 60 L70 92 V70 H14Z" fill="#2fa866"/>',
+light:'<path d="M60 12 Q92 12 92 44 Q92 62 76 74 V86 H44 V74 Q28 62 28 44 Q28 12 60 12Z" fill="#ffd23f"/><rect x="44" y="86" width="32" height="18" rx="4" fill="#9aa5ae"/><path d="M50 92 H70 M50 98 H70" stroke="#78909c" stroke-width="2"/><path d="M60 74 V52 l-6 -6 M60 52 l6 -6" stroke="#e0a800" stroke-width="3" fill="none"/>',
+coat:'<path d="M40 14 H80 L104 34 L96 60 L88 56 V108 H32 V56 L24 60 L16 34Z" fill="#8a5a2b"/><path d="M60 22 V108" stroke="#6b4423" stroke-width="3"/><path d="M40 14 L60 34 L80 14" fill="none" stroke="#6b4423" stroke-width="4"/><g fill="#ffd23f"><circle cx="66" cy="50" r="4"/><circle cx="66" cy="70" r="4"/><circle cx="66" cy="90" r="4"/></g>',
+goat:'<path d="M34 26 Q24 10 14 16 M50 24 Q48 8 38 8" stroke="#9aa5ae" stroke-width="5" fill="none"/><ellipse cx="70" cy="66" rx="34" ry="22" fill="#fff" stroke="#d5d0c0" stroke-width="3"/><ellipse cx="34" cy="42" rx="14" ry="18" fill="#fff" stroke="#d5d0c0" stroke-width="3"/><path d="M28 58 L32 74 L38 58" fill="#d5d0c0"/><circle cx="32" cy="38" r="3" fill="#143326"/><path d="M52 86 V108 M88 86 V108" stroke="#9aa5ae" stroke-width="6"/>',
+cold:'<rect x="22" y="40" width="54" height="54" rx="10" fill="#bfe6ff" stroke="#5bb4f5" stroke-width="3"/><path d="M32 52 L44 52" stroke="#fff" stroke-width="5" stroke-linecap="round"/><g stroke="#2c7be5" stroke-width="4" stroke-linecap="round"><path d="M92 14 V50 M76 32 H108 M81 21 L103 43 M103 21 L81 43"/></g>',
+gold:'<path d="M14 98 L24 74 H54 L64 98Z M56 98 L66 74 H96 L106 98Z M34 72 L44 48 H74 L84 72Z" fill="#ffc107" stroke="#c99400" stroke-width="3"/><path d="M48 54 L46 62" stroke="#fff3b0" stroke-width="3"/>',
+wing:'<path d="M14 82 Q30 24 104 18 Q96 40 80 46 Q96 50 92 60 Q76 66 66 64 Q76 72 70 80 Q50 88 14 82Z" fill="#2c7be5"/><path d="M30 74 Q56 52 94 26" stroke="#81d4fa" stroke-width="3" fill="none"/>',
+bang:'<path d="M60 6 L72 36 L104 22 L88 52 L116 66 L84 74 L92 108 L64 86 L40 112 L38 80 L6 80 L30 58 L8 30 L42 38Z" fill="#ff6b57"/><path d="M60 26 L68 44 L88 38 L78 56 L96 66 L74 70 L78 90 L62 78 L46 94 L46 74 L26 72 L40 60 L28 44 L48 48Z" fill="#ffd23f"/><text x="60" y="68" text-anchor="middle" font-size="18" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">BANG</text>',
+zip:'<rect x="30" y="8" width="60" height="104" rx="8" fill="#2c7be5"/><path d="M60 8 V112" stroke="#1e5fb8" stroke-width="10"/><path d="M54 16 H66 M54 28 H66 M54 40 H66 M54 52 H66" stroke="#cfd8dc" stroke-width="4"/><rect x="50" y="58" width="20" height="16" rx="3" fill="#cfd8dc"/><rect x="56" y="74" width="8" height="18" rx="3" fill="#9aa5ae"/>',
+buzz:'<ellipse cx="38" cy="46" rx="12" ry="16" fill="#e2f3ff" stroke="#9ecbe8" stroke-width="2"/><ellipse cx="62" cy="46" rx="12" ry="16" fill="#e2f3ff" stroke="#9ecbe8" stroke-width="2"/><ellipse cx="50" cy="76" rx="28" ry="20" fill="#ffd23f"/><path d="M38 60 V92 M50 56 V96 M62 60 V92" stroke="#2b2b2b" stroke-width="6"/><text x="98" y="44" text-anchor="middle" font-size="20" font-weight="800" fill="#ff6b57" font-family="Baloo 2,sans-serif">zzz</text>',
+bus:'<rect x="10" y="26" width="100" height="64" rx="10" fill="#ffc107"/><g fill="#e2f3ff"><rect x="18" y="34" width="18" height="20" rx="3"/><rect x="42" y="34" width="18" height="20" rx="3"/><rect x="66" y="34" width="18" height="20" rx="3"/><rect x="90" y="34" width="14" height="36" rx="3"/></g><path d="M10 70 H110" stroke="#e0a800" stroke-width="4"/><circle cx="32" cy="92" r="11" fill="#2b2b2b"/><circle cx="88" cy="92" r="11" fill="#2b2b2b"/>',
+prize:'<path d="M44 10 L56 52 M76 10 L64 52" stroke="#e53935" stroke-width="10"/><circle cx="60" cy="76" r="30" fill="#ffc107" stroke="#c99400" stroke-width="4"/><path d="M60 58 l6 12 l13 2 l-10 9 l3 13 l-12 -7 l-12 7 l3 -13 l-10 -9 l13 -2Z" fill="#fff3b0"/>',
+price:'<path d="M14 54 L48 20 H100 V72 L66 106 Z" fill="#ff6b57"/><circle cx="84" cy="36" r="7" fill="#fff"/><text x="62" y="74" text-anchor="middle" font-size="26" font-weight="800" fill="#fff" font-family="Baloo 2,sans-serif" transform="rotate(-45 62 64)">₹10</text>',
+bird:'<path d="M90 50 L114 44 L96 60Z" fill="#ff9f1c"/><ellipse cx="58" cy="66" rx="38" ry="28" fill="#2c7be5"/><circle cx="84" cy="50" r="18" fill="#2c7be5"/><circle cx="88" cy="46" r="4" fill="#fff"/><circle cx="89" cy="46" r="2" fill="#143326"/><path d="M30 60 Q50 44 70 66 Q50 76 30 60Z" fill="#1e5fb8"/><path d="M22 70 L6 62 L10 80Z" fill="#1e5fb8"/><path d="M52 92 V106 M66 92 V106" stroke="#ff9f1c" stroke-width="4"/>',
+farm:'<rect width="120" height="120" rx="14" fill="#bfe6ff"/><path d="M0 92 H120 V120 H0Z" fill="#5cb85c"/><path d="M24 92 V52 L56 28 L88 52 V92Z" fill="#d84a3a"/><rect x="44" y="64" width="24" height="28" fill="#fff4d6"/><path d="M44 64 L68 92 M68 64 L44 92" stroke="#d84a3a" stroke-width="3"/><path d="M92 92 V60 Q92 50 102 50 Q112 50 112 60 V92Z" fill="#9aa5ae"/>'
+});
+Object.assign(P,{
+sun:'<circle cx="60" cy="60" r="26" fill="#ffd23f"/><g stroke="#ffb300" stroke-width="6" stroke-linecap="round"><path d="M60 12 V24 M60 96 V108 M12 60 H24 M96 60 H108 M26 26 L34 34 M86 86 L94 94 M94 26 L86 34 M34 86 L26 94"/></g>',
+fish:'<path d="M84 60 L112 38 L106 60 L112 82Z" fill="#ff9f1c"/><ellipse cx="54" cy="60" rx="40" ry="26" fill="#ffb347"/><circle cx="32" cy="54" r="5" fill="#143326"/><path d="M58 40 Q66 60 58 80" stroke="#ff9f1c" stroke-width="4" fill="none"/>',
+frog:'<ellipse cx="60" cy="74" rx="42" ry="30" fill="#4caf50"/><circle cx="40" cy="42" r="15" fill="#4caf50"/><circle cx="80" cy="42" r="15" fill="#4caf50"/><circle cx="40" cy="40" r="8" fill="#fff"/><circle cx="80" cy="40" r="8" fill="#fff"/><circle cx="41" cy="41" r="4" fill="#143326"/><circle cx="79" cy="41" r="4" fill="#143326"/><path d="M38 76 Q60 92 82 76" stroke="#2e7d32" stroke-width="4" fill="none"/>',
+flag:'<path d="M28 10 V112" stroke="#8a5a2b" stroke-width="6" stroke-linecap="round"/><path d="M31 14 H102 L88 38 L102 62 H31Z" fill="#e53935"/><circle cx="58" cy="38" r="9" fill="#fff"/>',
+star:'<path d="M60 10 L74 44 L110 46 L82 68 L92 104 L60 84 L28 104 L38 68 L10 46 L46 44Z" fill="#ffd23f" stroke="#e0a800" stroke-width="3"/>',
+drum:'<path d="M20 44 V88 Q60 108 100 88 V44" fill="#e53935"/><ellipse cx="60" cy="44" rx="40" ry="14" fill="#fff4d6" stroke="#c9a35a" stroke-width="3"/><path d="M20 52 L40 92 L60 54 L80 94 L100 52" stroke="#ffd23f" stroke-width="4" fill="none"/><path d="M70 30 L104 6 M50 30 L20 8" stroke="#8a5a2b" stroke-width="5" stroke-linecap="round"/>',
+crab:'<ellipse cx="60" cy="70" rx="34" ry="22" fill="#e53935"/><path d="M26 64 L10 52 M26 74 L8 76 M94 64 L110 52 M94 74 L112 76" stroke="#e53935" stroke-width="5" stroke-linecap="round"/><path d="M34 52 Q22 30 34 22 Q40 34 30 36 M86 52 Q98 30 86 22 Q80 34 90 36" stroke="#e53935" stroke-width="6" fill="none"/><circle cx="50" cy="58" r="4" fill="#143326"/><circle cx="70" cy="58" r="4" fill="#143326"/>',
+duck:'<ellipse cx="62" cy="74" rx="40" ry="24" fill="#ffd23f"/><circle cx="34" cy="44" r="18" fill="#ffd23f"/><path d="M14 46 L2 50 L14 54Z" fill="#ff9f1c"/><circle cx="30" cy="40" r="3.5" fill="#143326"/><path d="M60 68 Q80 56 96 70" stroke="#e0b400" stroke-width="4" fill="none"/>'
+});
+Object.assign(P,{
+apple:'<path d="M60 34 Q56 22 50 16" stroke="#6b4423" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M58 26 Q72 12 86 20 Q74 32 58 26Z" fill="#3fae5a"/><path d="M60 38 C40 26 16 40 20 66 C24 94 44 108 60 100 C76 108 96 94 100 66 C104 40 80 26 60 38Z" fill="#e8413c"/><ellipse cx="42" cy="54" rx="7" ry="11" fill="#fff" opacity=".35"/>',
+egg:'<ellipse cx="60" cy="66" rx="32" ry="40" fill="#fff8e6" stroke="#e0c48a" stroke-width="4"/><ellipse cx="48" cy="50" rx="7" ry="11" fill="#fff" opacity=".9"/>',
+ink:'<rect x="36" y="44" width="48" height="58" rx="10" fill="#1f3f8f"/><rect x="48" y="26" width="24" height="20" rx="4" fill="#333"/><rect x="42" y="62" width="36" height="22" rx="4" fill="#fff"/><text x="60" y="79" text-anchor="middle" font-size="15" font-weight="800" fill="#1f3f8f" font-family="Baloo 2,sans-serif">INK</text><path d="M86 96 q8 4 6 12 q-8 -2 -6 -12Z" fill="#1f3f8f"/>',
+octopus:'<g fill="#9b5de5"><ellipse cx="60" cy="48" rx="30" ry="28"/><path d="M34 62 q-10 22 -22 30 q14 2 24 -14Z"/><path d="M44 70 q-6 24 -14 36 q14 -4 20 -24Z"/><path d="M56 72 q-2 22 -4 36 q10 -8 10 -34Z"/><path d="M64 72 q2 22 4 36 q-10 -8 -10 -34Z"/><path d="M76 70 q6 24 14 36 q-14 -4 -20 -24Z"/><path d="M86 62 q10 22 22 30 q-14 2 -24 -14Z"/></g><circle cx="49" cy="46" r="7" fill="#fff"/><circle cx="71" cy="46" r="7" fill="#fff"/><circle cx="50" cy="47" r="3.5" fill="#222"/><circle cx="72" cy="47" r="3.5" fill="#222"/><path d="M52 60 q8 6 16 0" stroke="#5a2d91" stroke-width="3" fill="none" stroke-linecap="round"/>',
+umbrella:'<path d="M12 60 Q60 4 108 60 Q100 52 92 60 Q84 52 76 60 Q68 52 60 60 Q52 52 44 60 Q36 52 28 60 Q20 52 12 60Z" fill="#ff6b57"/><path d="M60 22 Q50 40 44 60 M60 22 Q70 40 76 60" stroke="#c94b3a" stroke-width="2" fill="none"/><path d="M60 58 V98 q0 10 -10 10 q-8 0 -8 -8" stroke="#555" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="60" cy="16" r="4" fill="#555"/>',
+nest:'<ellipse cx="60" cy="58" rx="13" ry="16" fill="#cfe8ff"/><ellipse cx="44" cy="62" rx="11" ry="14" fill="#cfe8ff"/><ellipse cx="76" cy="62" rx="11" ry="14" fill="#cfe8ff"/><path d="M14 66 Q60 54 106 66 Q100 98 60 100 Q20 98 14 66Z" fill="#9a6a3a"/><path d="M20 72 Q60 64 100 72 M24 82 Q60 74 96 82 M32 92 Q60 86 88 92" stroke="#6e4622" stroke-width="3" fill="none"/>',
+dog:'<ellipse cx="58" cy="78" rx="30" ry="20" fill="#c8894f"/><circle cx="86" cy="54" r="18" fill="#c8894f"/><ellipse cx="94" cy="44" rx="7" ry="14" fill="#8a5a2b" transform="rotate(25 94 44)"/><circle cx="90" cy="52" r="3" fill="#222"/><circle cx="102" cy="60" r="4" fill="#222"/><path d="M28 74 q-14 -10 -10 -24" stroke="#c8894f" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="36" y="88" width="8" height="18" rx="3" fill="#a96f3d"/><rect x="70" y="88" width="8" height="18" rx="3" fill="#a96f3d"/>',
+log:'<rect x="18" y="46" width="80" height="36" rx="18" fill="#9a6a3a"/><ellipse cx="98" cy="64" rx="12" ry="18" fill="#e2b77f"/><ellipse cx="98" cy="64" rx="6" ry="9" fill="none" stroke="#9a6a3a" stroke-width="2"/><path d="M34 56 h30 M30 70 h40" stroke="#6e4622" stroke-width="3" stroke-linecap="round"/><path d="M50 46 q4 -12 12 -14" stroke="#3fae5a" stroke-width="4" fill="none"/>',
+top:'<path d="M60 18 V34" stroke="#555" stroke-width="6" stroke-linecap="round"/><path d="M22 52 Q60 24 98 52 Q80 80 60 104 Q40 80 22 52Z" fill="#2c7be5"/><path d="M26 56 Q60 40 94 56" stroke="#ffd23f" stroke-width="8" fill="none"/><path d="M38 76 Q60 66 82 76" stroke="#ff6b57" stroke-width="6" fill="none"/>'
+});
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const card=k=>'<rect x="6" y="28" width="108" height="64" rx="16" fill="#fff" stroke="#d5e8d2" stroke-width="3"/><text x="60" y="'+(k.length>4?72:76)+'" text-anchor="middle" font-size="'+(k.length>4?30:38)+'" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">'+k+'</text>';
+const art=k=>P[k]||card(k);
+const pic=(k,el)=>{if(el){el.innerHTML=art(k);el.setAttribute('aria-label',k);return ''}return '<svg viewBox="0 0 120 120" class="pic" role="img" aria-label="'+k+'">'+art(k)+'</svg>'};
+const mark=(w,h)=>{if(!h)return w;const i=w.indexOf(h);if(i<0)return w;return w.slice(0,i)+'<span class="hi">'+h+'</span>'+w.slice(i+h.length)};
+let voice=null;
+function pickVoice(){try{const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));const FEM=/emma|libby|sonia|maisie|hazel|susan|kate|serena|martha|stephanie|uk english female|neerja|heera|veena|aria|jenny|ava|michelle|zira|samantha|karen|moira|tessa|fiona|female/i;const nat=a=>a.slice().sort((p,q)=>(/natural|online|neural/i.test(q.name)?1:0)-(/natural|online|neural/i.test(p.name)?1:0));let saved=null;try{saved=localStorage.getItem('ss_voice')}catch(e){}voice=(saved&&v.find(x=>x.name===saved))||nat(v.filter(x=>/emma/i.test(x.name)))[0]||nat(v.filter(x=>/^en-GB/i.test(x.lang)&&FEM.test(x.name)))[0]||nat(v.filter(x=>/^en-IN/i.test(x.lang)&&FEM.test(x.name)))[0]||nat(v.filter(x=>FEM.test(x.name)))[0]||v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/en-IN/i.test(x.lang))||v[0]||null;if(window.onVoice)onVoice()}catch(e){}}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+function say(text,rate,onWord){return new Promise(res=>{let done=false;const end=()=>{if(done)return;done=true;res()};setTimeout(end,1200+text.length*110);try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);if(voice)u.voice=voice;u.lang=voice?voice.lang:'en-GB';u.rate=rate||.8;u.onend=end;u.onerror=end;if(onWord)u.onboundary=e=>{if(e.name==='word'||e.charIndex!==undefined)onWord(e.charIndex)};speechSynthesis.speak(u)}catch(e){end()}})}
+let ac=null;function actx(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();return ac}
+function tone(f,t,d,v){try{const a=actx(),o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,a.currentTime+t);g.gain.linearRampToValueAtTime(v||.16,a.currentTime+t+.02);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+t+d);o.connect(g).connect(a.destination);o.start(a.currentTime+t);o.stop(a.currentTime+t+d+.05)}catch(e){}}
+function chime(){[523,659,784].forEach((f,i)=>tone(f,i*.08,.22))}
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fwc=document.createElement('canvas');fwc.style.cssText='position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:50';fwc.setAttribute('aria-hidden','true');document.body.appendChild(fwc);
+const fx=fwc.getContext('2d');let parts=[],fwOn=false;const FWC=['#ff6b57','#ffd23f','#2fa866','#2c7be5','#9b5de5','#ff6b9a'];
+function fwSize(){const d=devicePixelRatio||1;fwc.width=innerWidth*d;fwc.height=innerHeight*d;fx.setTransform(d,0,0,d,0,0)}fwSize();addEventListener('resize',fwSize);
+function burst(x,y,n){if(calm)return;for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=2+Math.random()*5;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1,l:55+Math.random()*30,c:FWC[i%FWC.length],r:2+Math.random()*3})}if(!fwOn){fwOn=true;requestAnimationFrame(step)}}
+function step(){fx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.08;p.l--;fx.globalAlpha=Math.max(0,Math.min(1,p.l/40));fx.fillStyle=p.c;fx.fillRect(p.x,p.y,p.r*2,p.r*2);return p.l>0});fx.globalAlpha=1;if(parts.length)requestAnimationFrame(step);else{fwOn=false;fx.clearRect(0,0,innerWidth,innerHeight)}}
+function cheer(el){const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,50);chime()}
+function bigCheer(){if(calm)return chime();for(let i=0;i<5;i++)setTimeout(()=>burst(innerWidth*(.2+Math.random()*.6),innerHeight*(.2+Math.random()*.3),90),i*300);chime()}
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+// text size
+(function(){const z=store.get('ss_textsize',1);function setZ(v){document.documentElement.style.setProperty('--z',v);$$('.tsz button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.z===+v));store.set('ss_textsize',v)}$$('.tsz button').forEach(b=>b.addEventListener('click',()=>setZ(+b.dataset.z)));setZ(z)})();
+// step navigation
+function setupSteps(key){const steps=$$('.step'),done=new Set(store.get(key,[]));let cur=0;
+ $('#steps').innerHTML=steps.map((s,i)=>'<button data-i="'+i+'">'+(i+1)+'. '+s.dataset.short+'</button>').join('');
+ function go(i){cur=i;steps.forEach((s,j)=>s.classList.toggle('on',j===i));done.add(i);store.set(key,[...done]);$$('#steps button').forEach((b,j)=>{b.setAttribute('aria-current',j===i);b.classList.toggle('done',done.has(j))});scrollTo({top:0,behavior:'smooth'});steps[i].dispatchEvent(new Event('open'))}
+ $$('#steps button').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.i)));
+ steps.forEach((s,i)=>{const n=document.createElement('div');n.className='nav';n.innerHTML=(i?'<button class="btn o" data-d="-1">Back</button>':'<span></span>')+(i<steps.length-1?'<button class="btn g" data-d="1">Next: '+steps[i+1].dataset.short+'</button>':'<span></span>');s.appendChild(n);n.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>go(i+ +b.dataset.d)))});
+ go(0)}
+
+$$('[data-pip]').forEach(t=>t.insertAdjacentHTML('afterbegin',document.querySelector('.pipsvg').outerHTML));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const split=w=>{const m=w.match(/^(sh|ch|th|[a-z])([aeiou])(ck|sh|ch|th|ng|ss|ll|[a-z])$/);return m?[m[1],m[2],m[3]]:w.split('')};
+function printIt(html){$('#printroot').innerHTML=html;document.documentElement.classList.add('printing');const done=()=>{document.documentElement.classList.remove('printing');removeEventListener('afterprint',done)};addEventListener('afterprint',done);setTimeout(()=>{try{print()}catch(e){done()}},60)}
+const strip=h=>h.replace(/<[^>]+>/g,'');
+
+// listen to instructions
+let lisRun=0;
+$$('.howto').forEach(h=>{const b=h.querySelector('.lis');b.addEventListener('click',async()=>{const my=++lisRun;const items=[...h.querySelectorAll('li')];b.textContent='Reading...';for(let i=0;i<items.length;i++){if(my!==lisRun)break;items.forEach(x=>x.classList.remove('now'));items[i].classList.add('now');await say('Step '+(i+1)+'. '+strip(items[i].innerHTML),.9)}items.forEach(x=>x.classList.remove('now'));if(my===lisRun)b.textContent='Listen to these instructions'})});
+document.querySelector('#steps').addEventListener('click',()=>{lisRun++;try{speechSynthesis.cancel()}catch(e){}$$('.howto .lis').forEach(b=>b.textContent='Listen to these instructions');$$('.howto li').forEach(x=>x.classList.remove('now'))});
+
+// recorder
+function recorder(el){const max=+el.dataset.max||60,key=el.dataset.rec;el.insertAdjacentHTML('beforeend','<div class="row"><button class="btn c" data-a="rec">Record</button><button class="btn o" data-a="stop" disabled>Stop</button><button class="btn g" data-a="play" disabled>Play</button><a class="btn o" data-a="dl" style="display:none;text-decoration:none;line-height:44px" download="'+key+'-recording.webm">Download</a><span class="t">0:00</span></div><p class="m" style="margin:6px 0 0" aria-live="polite">Press Record when you are ready.</p>');
+ const q=a=>el.querySelector('[data-a="'+a+'"]'),t=el.querySelector('.t'),m=el.querySelector('.m');let r=null,st=null,url=null,tick=null,sec=0;
+ const fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+ function stop(){if(r&&r.state!=='inactive')r.stop();clearInterval(tick)}
+ q('rec').addEventListener('click',async()=>{try{st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){m.textContent='The microphone is blocked. Allow it in your browser (the icon next to the address bar), or use a phone or laptop with a microphone.';return}
+  const ch=[];r=new MediaRecorder(st);r.ondataavailable=e=>ch.push(e.data);r.onstop=()=>{st.getTracks().forEach(x=>x.stop());const bl=new Blob(ch,{type:r.mimeType||'audio/webm'});if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(bl);q('play').disabled=false;q('dl').href=url;q('dl').style.display='';q('rec').disabled=false;q('stop').disabled=true;q('rec').textContent='Record again';m.textContent='Recorded '+fmt(sec)+'. Press Play to listen.'};
+  r.start();sec=0;t.textContent='0:00';q('rec').disabled=true;q('stop').disabled=false;m.innerHTML='<span class="live"></span>Recording... speak now. It stops by itself at '+fmt(max)+'.';
+  tick=setInterval(()=>{sec++;t.textContent=fmt(sec);if(sec>=max)stop()},1000)});
+ q('stop').addEventListener('click',stop);
+ q('play').addEventListener('click',()=>{if(url)new Audio(url).play().catch(()=>{})})}
+$$('[data-rec]').forEach(recorder);
+function checklist(el,items,key,msg,good){const saved=store.get(key,[]);el.innerHTML=items.map((it,i)=>'<label><input type="checkbox" data-i="'+i+'"'+(saved.includes(i)?' checked':'')+'><span>'+it+'</span></label>').join('');
+ const upd=()=>{const on=[...el.querySelectorAll('input')].filter(x=>x.checked).map(x=>+x.dataset.i);store.set(key,on);msg.textContent=on.length===items.length?good:on.length?on.length+' of '+items.length+' ticked.':''; return on.length};
+ el.querySelectorAll('input').forEach(x=>x.addEventListener('change',()=>{if(upd()===items.length)bigCheer()}));upd()}
+
+// 2 teach a word
+const TW={sat:['s','a','t'],pin:['p','i','n'],hot:['h','o','t'],bed:['b','e','d'],cup:['c','u','p']};
+const TWP={sat:'mat',pin:'pin',hot:'hot',bed:'bed',cup:'cup'};
+let twW='sat',twRun=0;
+function twScript(w){const s=TW[w],dash=s.join(' ... ');return [
+ ['t','I do','Look at this word. Watch my finger and listen.','Point under the first letter.',"Look at this word. Watch my finger and listen."],
+ ['t','I do',s.map(x=>'/'+x+'/').join(' ')+' ... '+w+'!','Touch each letter as you say its sound, then sweep your finger under the whole word.','Listen to the sounds, then the word. '+w+'!'],
+ ['b','We do','Say it with me: '+s.map(x=>'/'+x+'/').join(' ')+' ... '+w+'.','Point again. Say the sounds together, slowly, then blend.','Now say it with me. '+w+'.'],
+ ['t','You do','Your turn. Point and read.','Give the child the card. Stay quiet and wait.','Your turn. Point and read.'],
+ ['c','Child',s.map(x=>'/'+x+'/').join(' ')+' ... '+w,'The child sounds out and blends alone.',w],
+ ['t','Praise','You said every sound and blended them. That says '+w+'!','Name exactly what the child did well.','You said every sound and blended them. That says '+w+'!']]}
+function drawTW(){$('#tw').innerHTML=Object.keys(TW).map(w=>'<button data-w="'+w+'" aria-pressed="'+(w===twW)+'">'+w+'</button>').join('');
+ $$('#tw button').forEach(b=>b.addEventListener('click',()=>{twW=b.dataset.w;twRun++;drawTW()}));
+ $('#twpic').innerHTML=(TWP[twW]===twW?pic(twW):'')+'<span class="w">'+twW+'</span>';
+ $('#twscript').innerHTML=twScript(twW).map((l,i)=>'<div class="line" data-i="'+i+'"><span class="who '+l[0]+'">'+l[1]+'</span><div><p>'+l[2]+'</p><p class="do">'+l[3]+'</p></div></div>').join('')}
+$('#twplay').addEventListener('click',async()=>{const my=++twRun;const L=twScript(twW);for(let i=0;i<L.length;i++){if(my!==twRun)break;$$('#twscript .line').forEach((x,j)=>x.classList.toggle('now',j===i));$$('#twscript .line')[i].scrollIntoView({block:'nearest',behavior:'smooth'});await say(L[i][4],.85);await wait(500)}$$('#twscript .line').forEach(x=>x.classList.remove('now'))});
+$('#twstop').addEventListener('click',()=>{twRun++;try{speechSynthesis.cancel()}catch(e){}$$('#twscript .line').forEach(x=>x.classList.remove('now'))});
+drawTW();
+checklist($('#twchk'),['I said pure sounds, with no "uh" on the end.','I pointed to each letter as I said its sound.','I blended clearly and said the whole word.','I gave the child a turn and waited quietly.','I praised something specific.','My voice was warm and encouraging.'],'ss_l4_tw',$('#twmsg'),'Excellent: that is a model teaching sequence.');
+
+// choice cards with scripts
+function choiceCards(el,data,onAll){let first=0,ans=0;el.innerHTML=data.map((d,i)=>'<div class="sc" data-i="'+i+'"><p class="who2">'+d.q+'</p>'+(d.d?'<p style="margin:0">'+d.d+'</p>':'')+'<div class="opts2">'+d.o.map((o,j)=>'<button data-j="'+j+'">'+o+'</button>').join('')+'</div><p class="why">'+d.w+'</p>'+(d.s?'<div class="say2"><b>What to say:</b> "'+d.s+'" <button class="btn o hs" style="min-height:40px;margin-left:6px">Hear it</button></div>':'')+'</div>').join('');
+ el.querySelectorAll('.sc').forEach(sc=>{const d=data[+sc.dataset.i];let tried=false;
+  sc.querySelectorAll('.opts2 button').forEach(b=>b.addEventListener('click',()=>{if(sc.classList.contains('done'))return;
+   if(+b.dataset.j===d.a){b.classList.add('ok');sc.classList.add('done');if(!tried)first++;ans++;cheer(b);if(ans===data.length&&onAll)onAll(first)}
+   else{b.classList.add('no','shake');tried=true;setTimeout(()=>b.classList.remove('shake'),400);sc.querySelector('.why').style.display='block';sc.querySelector('.why').textContent=d.n||'Not the best choice. Think about how the child will feel, and what helps them fix it themselves.'}}));
+  const hs=sc.querySelector('.hs');if(hs)hs.addEventListener('click',()=>say(d.s,.85))});
+ el.querySelectorAll('.sc').forEach(sc=>{const d=data[+sc.dataset.i];new MutationObserver(()=>{if(sc.classList.contains('done'))sc.querySelector('.why').textContent=d.w}).observe(sc,{attributes:true})})}
+
+// 3 correction
+choiceCards($('#corr'),[
+ {q:'The child reads "cat" as "cot".',o:['"No, that\'s wrong. It\'s cat."','Pause, point to the a, and ask: "What sound does this letter make?" Then blend together.','Say nothing and turn the page.'],a:1,w:'The child fixes the one part that went wrong and blends again, so they learn how to correct themselves.',s:'Nearly! Look at this letter. What sound does it make? Yes, a. Now let\'s blend: c, a, t. Cat! You fixed it.'},
+ {q:'The child says letter names: "see, ay, tee".',o:['Model the sounds: "We say the sounds, not the names. Listen: c, a, t." Then have them copy.','Tell them they are wrong to use letter names.','Accept it, because they know the letters.'],a:0,w:'Letter names do not blend into words. Model the sounds, then have the child echo them.',s:'Good, you know the letter names! When we read, we use their sounds. Listen: c, a, t. Now you try.'},
+ {q:'The child reads "pin" as "pig" after looking at a picture of a pig nearby.',o:['Praise the guess, because it fits the picture.','Cover the picture and say: "Let\'s check the last sound." Point to the n.','Read the word for them.'],a:1,w:'Covering the picture moves the child\'s eyes back to the letters. Checking the last sound breaks the guessing habit.',s:'Let\'s check with our eyes. Point to the last letter. What sound is it? n. So the word is p, i, n, pin!'},
+ {q:'The child says the sounds correctly, "s, a, t", but cannot blend them.',o:['Say the sounds closer together, stretching them: "sssaaat", and ask the child to copy.','Tell them to try harder.','Move on to a harder word.'],a:0,w:'Stretching the sounds so they touch is the bridge to blending. Start with sounds that can be held, like s and m.',s:'Listen, I\'ll make them touch: sss-aaa-t. Now you make them touch. Sat! You blended it!'}]);
+
+// 4 blend and segment
+const BW=['sun','map','fish','frog','shop'];let bwW='sun',bStage=0;
+const CAPS=['Say each sound, one at a time.','Say them closer together.','Say them together, smoothly.','Say the word! Sweep your hand under it.'];
+function drawBW(){$('#bw').innerHTML=BW.map(w=>'<button data-w="'+w+'" aria-pressed="'+(w===bwW)+'">'+w+'</button>').join('');$$('#bw button').forEach(b=>b.addEventListener('click',()=>{bwW=b.dataset.w;drawBW()}));bStage=0;
+ const parts=bwW==='frog'?['f','r','o','g']:split(bwW);$('#bdemo').className='demo apart';$('#bdemo').innerHTML=parts.map(s=>'<div class="t2'+('aeiou'.includes(s)?' vow':'')+'">'+s+'</div>').join('');$('#bcap').textContent='Press "Next move" to start.'}
+$('#bnext').addEventListener('click',async()=>{const tiles=$$('#bdemo .t2');if(bStage>=4){drawBW();return}
+ $('#bcap').textContent=(bStage+1)+'. '+CAPS[bStage];
+ if(bStage===0){for(const t of tiles){t.classList.add('lit');await wait(500);t.classList.remove('lit')}}
+ if(bStage===1)$('#bdemo').className='demo mid';
+ if(bStage===2)$('#bdemo').className='demo together';
+ if(bStage===3){cheer($('#bdemo'));say(bwW,.75)}
+ bStage++;$('#bnext').textContent=bStage>=4?'Try again':'Next move'});
+$('#breset').addEventListener('click',()=>{drawBW();$('#bnext').textContent='Next move'});
+drawBW();
+const SW=['dog','fish','hat','ship','bed','chip','sun','frog','duck','van'];let swI=0;
+function sw(){return SW[swI%SW.length]}
+function sparts(w){return w==='frog'?['f','r','o','g']:split(w)}
+function drawSB(){$('#sboxes').innerHTML='<button></button>'.repeat(5);$$('#sboxes button').forEach(b=>b.addEventListener('click',()=>{b.classList.toggle('on');b.textContent=b.classList.contains('on')?'●':''}));$('#smsg').textContent=''}
+$('#shear').addEventListener('click',()=>say(sw(),.7));
+$('#snew').addEventListener('click',()=>{swI++;drawSB();say(sw(),.7)});
+$('#scheck').addEventListener('click',()=>{const n=$$('#sboxes .on').length,p=sparts(sw());if(n===p.length){$$('#sboxes button').forEach((b,i)=>{b.textContent=p[i]||'';b.classList.toggle('on',i<p.length)});$('#smsg').textContent='Yes! '+sw()+' has '+p.length+' sounds: '+p.join(' · ');cheer($('#sboxes'))}else $('#smsg').textContent=n?'Not quite. Say it slowly again: how many sounds?':'Tap one box for each sound first.'});
+drawSB();
+
+// 5 words to stories
+const ST=[
+ {n:'-at words',w:['cat','hat','mat','rat'],s:['A cat sat on a mat.','The rat has a hat.'],t:'The Cat and the Hat',st:['A cat sat on a mat.','A rat had a red hat.','The rat sat on the mat.','The cat got the hat!'],p:['cat','hat','mat','cat']},
+ {n:'-og and -ig words',w:['dog','log','pig','big'],s:['A dog is on a log.','The pig is big.'],t:'Dog and Pig',st:['A dog sat on a log.','A big pig got on the log.','The log fell in the mud.','The dog and the pig sit in the mud!'],p:['dog','log','pig','dog']},
+ {n:'-ug and -un words',w:['bug','mug','sun','bus'],s:['A bug is in a mug.','The bus is in the sun.'],t:'The Bug in the Mug',st:['A bug sat in a mug.','The sun was hot.','The bug got up and ran.','Run, bug, run! Get on the bus!'],p:['bug','mug','sun','bus']},
+ {n:'-en and -et words',w:['hen','pen','ten','vet'],s:['The hen is in a pen.','Ten men met a vet.'],t:'The Red Hen',st:['A red hen is in a pen.','The hen can peck, peck, peck.','The hen got wet.','The vet fed the hen. Get well, hen!'],p:['hen','pen','hen','vet']}];
+let stI=0,stL=0,stRun=0,allRun=0;
+$('#stset').innerHTML=ST.map((s,i)=>'<button data-i="'+i+'" aria-pressed="'+(i===0)+'">'+s.n+'</button>').join('');
+$$('#stset button').forEach(b=>b.addEventListener('click',()=>{stI=+b.dataset.i;$$('#stset button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawST()}));
+$$('#stlvl button').forEach(b=>b.addEventListener('click',()=>{stL=+b.dataset.l;$$('#stlvl button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawST()}));
+function sentHTML(s,i){return '<div class="sent" data-s="'+i+'">'+s.split(' ').map(w=>'<span>'+w+'</span>').join(' ')+'</div>'}
+async function readAlong(el,text){const my=++stRun;const spans=[...el.querySelectorAll('span')];const starts=[];let c=0;spans.forEach(s=>{starts.push(c);c+=s.textContent.length+1});
+ await say(text,.8,ci=>{if(my!==stRun)return;let k=0;starts.forEach((s,i)=>{if(ci>=s)k=i});spans.forEach((s,i)=>s.classList.toggle('now',i===k))});spans.forEach(s=>s.classList.remove('now'))}
+function drawST(){stRun++;allRun++;const S=ST[stI];let h='';
+ if(stL===0)h='<div class="wlist">'+S.w.map(w=>'<button data-w="'+w+'">'+pic(w)+w+'</button>').join('')+'</div>';
+ if(stL===1)h=S.s.map((s,i)=>'<div class="reader">'+pic(S.w[i*2]||S.w[0])+'<div>'+sentHTML(s,i)+'<button class="btn g ra" style="margin-top:8px">Read to me</button></div></div>').join('');
+ if(stL===2)h='<h3 style="text-align:center;font-size:30px">'+S.t+'</h3>'+S.st.map((s,i)=>'<div class="reader">'+pic(S.p[i])+'<div>'+sentHTML(s,i)+'</div></div>').join('')+'<div class="row"><button class="btn g" id="raall">Read to me</button></div>';
+ $('#stbody').innerHTML=h;
+ $$('#stbody .wlist button').forEach(b=>b.addEventListener('click',()=>{say(b.dataset.w,.75);cheer(b)}));
+ $$('#stbody .sent span').forEach(s=>s.addEventListener('click',()=>say(s.textContent.replace(/[^A-Za-z]/g,''),.75)));
+ $$('#stbody .ra').forEach(b=>b.addEventListener('click',()=>{const el=b.parentElement.querySelector('.sent');readAlong(el,el.textContent)}));
+ const all=$('#raall');if(all)all.addEventListener('click',async()=>{const tok=++allRun;for(const el of $$('#stbody .sent')){if(tok!==allRun)break;await readAlong(el,el.textContent);await wait(300)}})}
+drawST();
+
+// 6 feedback
+(function(){const items=[['"You said every sound in the word, then blended it. Brilliant!"',0],['"I saw your finger under each word. That helped you read the whole sentence."',0],['"You fixed that word on your own. That is what good readers do."',0],['"Good job."',1],['"Well done, clever girl."',1],['"Nice."',1],['"No, that\'s wrong again."',2],['"Hurry up, we haven\'t got all day."',2]];
+ const cats=[['Specific praise','Names exactly what the child did'],['Vague praise','Kind, but tells the child nothing'],['Discouraging','Makes the child less willing to try']];
+ let sel=null,placed=0;$('#fpool').innerHTML=shuffle(items).map(it=>'<button class="chip" data-c="'+it[1]+'">'+it[0]+'</button>').join('');
+ $('#fbins').innerHTML=cats.map((c,i)=>'<button class="bin" data-i="'+i+'"><h4>'+c[0]+'</h4><p>'+c[1]+'</p><div class="in"></div></button>').join('');
+ $$('#fpool .chip').forEach(b=>b.addEventListener('click',()=>{if(b.classList.contains('placed'))return;$$('#fpool .chip').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');sel=b;$('#fmsg').textContent='Now tap the box where it belongs.'}));
+ $$('#fbins .bin').forEach(bn=>bn.addEventListener('click',()=>{if(!sel){$('#fmsg').textContent='First tap a comment.';return}
+  if(+sel.dataset.c===+bn.dataset.i){bn.querySelector('.in').insertAdjacentHTML('beforeend','<span>'+sel.textContent+'</span>');sel.classList.add('placed');sel.setAttribute('aria-pressed','false');sel=null;placed++;cheer(bn);$('#fmsg').textContent=placed===items.length?'All sorted. Specific praise names the action.':'Yes! '+(items.length-placed)+' to go.';if(placed===items.length)bigCheer()}
+  else{bn.classList.add('shake');setTimeout(()=>bn.classList.remove('shake'),400);$('#fmsg').textContent='Not quite. Does it name what the child actually did?'}}))})();
+function fb(){const t='Well done, '+$('#fb1').value+'! Now '+$('#fb2').value+'.';$('#fbout').textContent='"'+t.charAt(0).toUpperCase()+t.slice(1)+'"';return t}
+['#fb1','#fb2'].forEach(s=>$(s).addEventListener('change',fb));fb();
+$('#fbsay').addEventListener('click',()=>say(fb(),.85));
+
+// 7 troubleshooting
+choiceCards($('#trouble'),[
+ {q:'The child gets stuck',d:'Aarav stares at the word "dog" and says nothing for a long time.',o:['Tell him the word straight away so he does not feel bad.','Wait, then give the smallest help: "What\'s the first sound?" If needed, say the first sound together.','Ask him to guess.'],a:1,w:'Give the least help that gets him moving. He still does the blending himself, so the success is his.',s:'Let\'s start together. Point to the first letter. What sound? d. Now the next one...'},
+ {q:'The child resists',d:'Meera pushes the cards away: "I don\'t want to read!"',o:['Insist she finishes the whole lesson.','Offer a choice and a game: "Shall we read three words or four? Then you can be the teacher."','Stop phonics for a week.'],a:1,w:'A small choice gives back some control, and a game lowers the stakes. Keep the task short and end with a win.',s:'Okay, you choose: three words or four? Then you can be the teacher and test me!'},
+ {q:'A struggling reader',d:'Leo still mixes up many short vowels after several weeks.',o:['Give him longer words to challenge him.','Simplify: one vowel at a time, fewer words, more repetition, and pictures for meaning.','Move him on with the group anyway.'],a:1,w:'Keep the skill, reduce the load. Overlearn one vowel before adding the next, and revisit known words daily.',s:'Today we\'re only going to look at a. Let\'s find all the a words: cat, map, bag!'},
+ {q:'Building independent reading',d:'Sana can decode well but never reads unless an adult asks.',o:['Give her a reading log with rewards for pages.','Let her choose from decodable books at her level, read with her daily for a few minutes, and let her read to a toy or a younger child.','Wait until she is older.'],a:1,w:'Choice, a daily routine and a real audience build the habit. Short and regular beats long and rare.',s:'Which book would you like to read to Teddy today? You choose!'}]);
+
+// 8 progress
+const SND=['s','a','t','p','i','n','m','d','g','o','c','k','ck','e','u','r','h','b','f','l','j','v','w','x','y','z','sh','ch','th','ng'];
+const LBL=['Not yet','Learning','Secure'];
+let pr=store.get('ss_l4_prog',{name:'',s:{},w:{}});
+$('#pname').value=pr.name||'';
+$('#pname').addEventListener('input',()=>{pr.name=$('#pname').value;save()});
+function save(){store.set('ss_l4_prog',pr)}
+function drawSG(){$('#sgrid').innerHTML=SND.map(s=>{const v=pr.s[s]||0;return '<button class="s'+v+'" data-s="'+s+'" aria-label="'+s+': '+LBL[v]+'">'+s+'<small>'+LBL[v]+'</small></button>'}).join('');
+ $$('#sgrid button').forEach(b=>b.addEventListener('click',()=>{const s=b.dataset.s;pr.s[s]=((pr.s[s]||0)+1)%3;save();drawSG()}));
+ const sec=SND.filter(s=>pr.s[s]===2),lea=SND.filter(s=>pr.s[s]===1),next=SND.filter(s=>!pr.s[s]).slice(0,4);
+ $('#psum').innerHTML=(pr.name?pr.name+': ':'')+sec.length+' secure, '+lea.length+' learning.'+(lea.length?' Keep practising: <b>'+lea.join(', ')+'</b>.':'')+(next.length?' Teach next: <b>'+next.join(', ')+'</b>.':' All sounds known!')}
+const WC=['sat','pin','hot','bed','cup','ship','chip','fish','frog','duck'];
+function drawWC(){$('#wcheck').innerHTML=WC.map(w=>'<div><b>'+w+'</b><span><button class="y" data-w="'+w+'" data-v="1" aria-pressed="'+(pr.w[w]===1)+'" aria-label="'+w+' correct">✓</button> <button class="n" data-w="'+w+'" data-v="0" aria-pressed="'+(pr.w[w]===0)+'" aria-label="'+w+' not yet">✗</button></span></div>').join('');
+ $$('#wcheck button').forEach(b=>b.addEventListener('click',()=>{pr.w[b.dataset.w]=+b.dataset.v;save();drawWC()}));
+ const done=WC.filter(w=>pr.w[w]!==undefined),ok=WC.filter(w=>pr.w[w]===1);
+ $('#wsum').textContent=done.length?ok.length+' of '+done.length+' words read correctly.'+(done.length===WC.length?(ok.length>=8?' Ready for new sounds and longer words.':ok.length>=5?' Good progress. Keep practising the words marked ✗.':' Go back to blending with known sounds before adding new ones.'):''):''}
+drawSG();drawWC();
+$('#preset').addEventListener('click',()=>{pr={name:'',s:{},w:{}};$('#pname').value='';save();drawSG();drawWC()});
+$('#pprint').addEventListener('click',()=>{const rows=SND.map(s=>'<td style="border:1px solid #999;padding:6px;text-align:center;font:700 22px sans-serif;background:'+['#fff','#fff4c2','#d8f3df'][pr.s[s]||0]+'">'+s+'<br><small style="font:12px sans-serif">'+LBL[pr.s[s]||0]+'</small></td>');let t='';for(let i=0;i<rows.length;i+=10)t+='<tr>'+rows.slice(i,i+10).join('')+'</tr>';
+ printIt('<div style="font-family:Atkinson Hyperlegible,sans-serif;color:#143326"><div style="color:#4f6b5d">SoundStart Boot Camp, The English Mentor</div><h2 style="font:800 30px Baloo 2,sans-serif">Phonics progress record'+(pr.name?': '+pr.name:'')+'</h2><p>Date: '+new Date().toLocaleDateString()+'</p><h3>Sounds</h3><table style="border-collapse:collapse">'+t+'</table><p>'+$('#psum').textContent+'</p><h3>Word reading check</h3><p>'+WC.map(w=>w+' '+(pr.w[w]===1?'✓':pr.w[w]===0?'✗':'–')).join(' &nbsp; ')+'</p><p>'+$('#wsum').textContent+'</p></div>')});
+
+// 9 mock lesson
+let mt=null,mleft=300;
+function mshow(){$('#mtimer').textContent=Math.floor(mleft/60)+':'+String(mleft%60).padStart(2,'0')}
+$('#mtgo').addEventListener('click',()=>{clearInterval(mt);mleft=300;mshow();mt=setInterval(()=>{mleft--;mshow();if(mleft===60)chime();if(mleft<=0){clearInterval(mt);$('#mtimer').textContent='Time!';bigCheer()}},1000)});
+$('#mtstop').addEventListener('click',()=>{clearInterval(mt)});
+$('#mprint').addEventListener('click',()=>printIt('<div style="font-family:Atkinson Hyperlegible,sans-serif;color:#143326;font-size:20px"><div style="color:#4f6b5d">SoundStart Boot Camp, The English Mentor</div><h2 style="font:800 30px Baloo 2,sans-serif">My 5-minute mock lesson</h2><p><b>Goal:</b> The child can blend and read '+$('#mgoal').value+'.</p><ol><li><b>Revisit (1 min):</b> '+$('#m1').value+'</li><li><b>Teach (1 min):</b> '+$('#m2').value+'</li><li><b>Practise (2 min):</b> '+$('#m3').value+'</li><li><b>Apply (1 min):</b> '+$('#m4').value+'</li></ol><p><b>Materials:</b> ______________________________</p><p><b>Notes:</b></p><div style="border:1px solid #999;height:160px"></div></div>'));
+checklist($('#mchk'),['The lesson had all four parts: Revisit, Teach, Practise, Apply.','I kept to about 5 minutes.','My sounds were pure and clear.','I used the I do, we do, you do pattern.','I corrected gently: pause, point, prompt, praise.','I gave specific praise at least twice.','The child read words on their own.','The child ended the lesson smiling.'],'ss_l4_mock',$('#mmsg'),'A complete, well-paced mock lesson. Well done!');
+$('#mnote').value=store.get('ss_l4_note','');$('#mnote').addEventListener('input',()=>store.set('ss_l4_note',$('#mnote').value));
+
+// 10 compare
+const RQ=['I can explain the difference between a letter and a sound.','I can help a child blend sounds to read a short word.','I know what digraphs and blends are.','I can plan a short phonics activity.','I can make simple materials such as sound cards.','I feel confident guiding a young reader.'];
+const LV=['Not yet','A little','Mostly','Confidently'];
+const r0=store.get('ss_selfrate_start',{});let r1=store.get('ss_selfrate_end',{});
+$('#cmp').innerHTML=RQ.map((q,i)=>'<div class="rq"><p>'+q+'</p><div class="opts">'+LV.map((l,j)=>'<button data-q="'+i+'" data-v="'+j+'" aria-pressed="'+(r1[i]===j)+'">'+l+'</button>').join('')+'</div></div>').join('');
+$$('#cmp button').forEach(b=>b.addEventListener('click',()=>{r1[b.dataset.q]=+b.dataset.v;store.set('ss_selfrate_end',r1);b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));cmp()}));
+function cmp(){const has0=Object.keys(r0).length>0;let h='';RQ.forEach((q,i)=>{h+='<p style="margin:10px 0 2px;font-weight:700">'+q+'</p><div class="bars">'+(has0?'<span>Day 1</span><div class="b"><i style="width:'+((r0[i]??-1)+1)*25+'%;background:#9fb5a8"></i></div>':'')+'<span>Today</span><div class="b"><i style="width:'+((r1[i]??-1)+1)*25+'%;background:var(--leaf)"></i></div></div>'});
+ const n=Object.keys(r1).length;let msg='';if(n===RQ.length){const a1=Object.values(r1).reduce((a,b)=>a+b,0)/6;if(has0){const a0=Object.values(r0).reduce((a,b)=>a+b,0)/Object.keys(r0).length;msg=a1>a0?'You have grown in confidence since Day 1. Well done!':'Your confidence is steady. Look back at the steps you rated lower and revisit them.'}else msg='Thank you for rating yourself.';if(a1>=2)bigCheer()}
+ $('#cmpres').innerHTML=(has0?'':'<p style="margin:0;color:var(--mute)">No Day 1 rating was found on this device, so only today\'s rating is shown.</p>')+h+(msg?'<p class="fb">'+msg+'</p>':'')}
+cmp();
+
+// 11 quiz
+choiceCards($('#quiz'),[
+ {q:'1. What are the three moves for teaching a new word?',o:['Read, write, test','I do, we do, you do','Look, cover, spell'],a:1,w:'You model, you do it together, then the child does it alone.'},
+ {q:'2. A child reads "cat" as "cot". What comes first?',o:['Say "No"','Pause and wait a few seconds','Read it for them'],a:1,w:'Pause first: many children correct themselves. Then point, prompt and praise.'},
+ {q:'3. Which is specific praise?',o:['"Good job!"','"You said every sound, then blended it!"','"Clever boy!"'],a:1,w:'It names exactly what the child did, so they know what to do again.'},
+ {q:'4. A child keeps guessing from pictures. What helps most?',o:['Bigger pictures','Cover the picture and point under each word','Harder words'],a:1,w:'Covering the picture moves the eyes to the letters.'},
+ {q:'5. What is the best order for building reading?',o:['Story, sentence, word','Words, then sentences, then mini-stories','Sentences only'],a:1,w:'Use the same words at each level so the story feels like a win.'},
+ {q:'6. When is a sound "secure"?',o:['When the child knows it once','When the child knows it quickly, in a new order, on two different days','When the child can write it'],a:1,w:'Secure means fast and reliable, not a lucky first time.'}
+],f=>{$('#qscore').textContent='You got '+f+' of 6 right first time.'+(f>=5?' Excellent!':' Look again at the steps you missed.');$('#cert').hidden=false;bigCheer();$('#cert').scrollIntoView({behavior:'smooth',block:'center'})});
+
+setupSteps('ss_l4_steps');
+
+}
+</script>
+</body>
+</html>

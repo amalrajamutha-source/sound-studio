@@ -567,7 +567,7 @@ farm:'<rect width="120" height="120" rx="14" fill="#bfe6ff"/><path d="M0 92 H120
 });
 // Pip's voice
 let voice=null;
-function pickVoice(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/en-IN/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}catch(e){}}
+function pickVoice(){try{const v=speechSynthesis.getVoices().filter(x=>/^en/i.test(x.lang));const FEM=/emma|libby|sonia|maisie|hazel|susan|kate|serena|martha|stephanie|uk english female|neerja|heera|veena|aria|jenny|ava|michelle|zira|samantha|karen|moira|tessa|fiona|female/i;const nat=a=>a.slice().sort((p,q)=>(/natural|online|neural/i.test(q.name)?1:0)-(/natural|online|neural/i.test(p.name)?1:0));let saved=null;try{saved=localStorage.getItem('ss_voice')}catch(e){}voice=(saved&&v.find(x=>x.name===saved))||nat(v.filter(x=>/emma/i.test(x.name)))[0]||nat(v.filter(x=>/^en-GB/i.test(x.lang)&&FEM.test(x.name)))[0]||nat(v.filter(x=>/^en-IN/i.test(x.lang)&&FEM.test(x.name)))[0]||nat(v.filter(x=>FEM.test(x.name)))[0]||v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/en-IN/i.test(x.lang))||v[0]||null;if(window.onVoice)onVoice()}catch(e){}}
 try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
 const pipEl=$('#pip');
 const pips=[...document.querySelectorAll('.pipsvg')];
