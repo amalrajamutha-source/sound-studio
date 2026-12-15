@@ -6,7 +6,7 @@
 <title>Phonics Foundations</title>
 <meta name="claude:search" content="Phonics Foundations, Day 1 of SoundStart Boot Camp by Dr Maria. An interactive lesson for parents, tutors and teachers with Pip the parrot: counting sounds, letter names versus sounds, short vowels and CVC word building, sorting blends and digraphs, silent e, word families, blending and segmenting, mini reading practice and a short self-check.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
 <script>
 /* Opens only inside Dr Maria's TrainerCentral course. Teacher preview: add #teacher-preview to the address. */
 (function(){var ok=/(^|\.)(trainercentral|trainercentralsite|zohositescontent|zoho)\.(in|com)$/;
@@ -21,7 +21,9 @@ if(!allowed)document.documentElement.classList.add('locked')})();
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f2219);--ink:light-dark(#143326,#eef7f0);--soft:light-dark(#f2f9ef,#173126);--line:light-dark(#d5e8d2,#2b4a3b);--green:#1f7a4d;--leaf:#2fa866;--sun:#ffd23f;--coral:#ff6b57;--sky:light-dark(#e2f3ff,#16324a);--mute:light-dark(#4f6b5d,#a9c4b5)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:20px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.btn,.steps button,.tsz button{font-family:"Baloo 2","Atkinson Hyperlegible",system-ui,sans-serif}
+header,main,footer{zoom:var(--z,1)}
 button,select{font:inherit;color:inherit;cursor:pointer}
 button{border:0;border-radius:16px;min-height:44px}
 button:focus-visible{outline:4px solid var(--coral);outline-offset:3px}
@@ -43,30 +45,35 @@ html.locked body>*{display:none!important}html.locked body>#lockmsg{display:flex
 header{background:var(--green);color:#fff;padding:14px 0 16px}
 .ht{display:flex;align-items:center;gap:14px}
 .ht svg{width:64px;height:74px;flex:none}
-.ht small{display:block;opacity:.85;font-size:15px;font-weight:600}
+.ht small{display:block;opacity:.9;font-size:18px;font-weight:600}
 .ht h1{font-size:clamp(28px,5vw,42px);font-weight:800}
 .steps{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.steps button{background:rgba(255,255,255,.14);color:#fff;min-height:36px;padding:0 12px;border-radius:20px;font-weight:700;font-size:15px}
+.steps button{background:rgba(255,255,255,.16);color:#fff;min-height:44px;padding:0 14px;border-radius:22px;font-weight:700;font-size:18px}
 .steps button.done{background:rgba(255,255,255,.3)}
 .steps button[aria-current=true]{background:#fff;color:#143326}
 main{padding:22px 0 30px}
 .step{display:none}.step.on{display:block}
 .step h2{font-size:clamp(26px,4vw,36px);font-weight:800}
-.lead{color:var(--mute);margin:4px 0 16px;font-size:18px;max-width:780px}
+.lead{color:var(--mute);margin:6px 0 18px;font-size:21px;max-width:820px}
 .card{background:var(--soft);border:2px solid var(--line);border-radius:24px;padding:16px}
 .tip{display:flex;gap:12px;align-items:flex-start;background:var(--sky);border-radius:22px;padding:12px 16px;margin-top:18px}
 .tip svg{width:52px;height:60px;flex:none}
 .tip b{display:block}
-.tip p{margin:2px 0}
+.tip p{margin:2px 0;font-size:20px}
 .nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;border-top:2px solid var(--line);padding-top:16px}
-.msg{text-align:center;font-weight:700;font-size:20px;min-height:32px;margin-top:10px}
-footer{padding:10px 0 40px;text-align:center;color:var(--mute);font-size:14px}
+.msg{text-align:center;font-weight:700;font-size:22px;min-height:32px;margin-top:10px}
+footer{padding:10px 0 40px;text-align:center;color:var(--mute);font-size:17px}
+.ht{justify-content:space-between}.ht>div:nth-child(2){flex:1}
+.tsz{display:flex;gap:4px;align-items:center;flex:none;font-size:17px;font-weight:700}
+.tsz button{background:rgba(255,255,255,.16);color:#fff;min-height:44px;min-width:48px;border-radius:14px;font-weight:800;padding:0 8px}
+.tsz button[aria-pressed=true]{background:#fff;color:#143326}
+@media(max-width:600px){.ht{flex-wrap:wrap}.tsz{order:3;width:100%;justify-content:flex-end}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="lockmsg"><div>This page opens inside Dr Maria's SoundStart Boot Camp on TrainerCentral.<br><br>Please sign in to your course to continue.</div></div>
-<header><div class="wrap"><div class="ht"><svg viewBox="0 0 120 140" class="pipsvg" role="img" aria-label="Pip the parrot"><path d="M10 118 Q60 108 112 120" stroke="#8a5a2b" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M52 112 L38 138 L50 136 L58 114Z" fill="#2c7be5"/><path d="M60 112 L56 139 L66 136 L66 114Z" fill="#ff6b57"/><ellipse cx="60" cy="84" rx="27" ry="34" fill="#34b86a"/><ellipse cx="66" cy="92" rx="15" ry="22" fill="#ffd23f"/><ellipse cx="44" cy="86" rx="12" ry="26" fill="#1f8f50" transform="rotate(12 44 86)"/><circle cx="62" cy="44" r="26" fill="#34b86a"/><path d="M44 22 Q50 6 60 18 Q64 4 72 20" fill="#ff6b57"/><ellipse cx="72" cy="42" rx="10" ry="11" fill="#fff"/><circle cx="73" cy="41" r="5" fill="#143326"/><circle cx="75" cy="39" r="1.6" fill="#fff"/><path d="M80 44 Q98 40 96 58 Q90 52 82 54Z" fill="#ff9f1c"/><path class="jaw" d="M80 53 Q90 56 89 62 Q82 62 79 56Z" fill="#e07b00"/></svg><div><small>SoundStart Boot Camp, Day 1</small><h1>Phonics Foundations</h1></div></div><nav class="steps" id="steps" aria-label="Steps"></nav></div></header>
+<header><div class="wrap"><div class="ht"><svg viewBox="0 0 120 140" class="pipsvg" role="img" aria-label="Pip the parrot"><path d="M10 118 Q60 108 112 120" stroke="#8a5a2b" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M52 112 L38 138 L50 136 L58 114Z" fill="#2c7be5"/><path d="M60 112 L56 139 L66 136 L66 114Z" fill="#ff6b57"/><ellipse cx="60" cy="84" rx="27" ry="34" fill="#34b86a"/><ellipse cx="66" cy="92" rx="15" ry="22" fill="#ffd23f"/><ellipse cx="44" cy="86" rx="12" ry="26" fill="#1f8f50" transform="rotate(12 44 86)"/><circle cx="62" cy="44" r="26" fill="#34b86a"/><path d="M44 22 Q50 6 60 18 Q64 4 72 20" fill="#ff6b57"/><ellipse cx="72" cy="42" rx="10" ry="11" fill="#fff"/><circle cx="73" cy="41" r="5" fill="#143326"/><circle cx="75" cy="39" r="1.6" fill="#fff"/><path d="M80 44 Q98 40 96 58 Q90 52 82 54Z" fill="#ff9f1c"/><path class="jaw" d="M80 53 Q90 56 89 62 Q82 62 79 56Z" fill="#e07b00"/></svg><div><small>SoundStart Boot Camp, Day 1</small><h1>Phonics Foundations</h1></div><div class="tsz" role="group" aria-label="Text size"><span>Text size</span><button data-z="1" style="font-size:18px">A</button><button data-z="1.15" style="font-size:22px">A+</button><button data-z="1.3" style="font-size:26px">A++</button></div></div><nav class="steps" id="steps" aria-label="Steps"></nav></div></header>
 <main class="wrap">
 
 <style>
@@ -80,12 +87,12 @@ footer{padding:10px 0 40px;text-align:center;color:var(--mute);font-size:14px}
 .boxes span{min-width:62px;height:62px;border:3px dashed var(--green);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:800;background:var(--bg)}
 .quiz{display:grid;gap:12px}
 .qq{background:var(--soft);border-radius:18px;padding:12px 16px}
-.qq p{margin:0 0 8px;font-weight:700;font-size:19px}
+.qq p{margin:0 0 8px;font-weight:700;font-size:21px}
 .qq .opts{display:flex;gap:8px;flex-wrap:wrap}
 .qq .opts button{background:var(--bg);border:2px solid var(--line);padding:4px 16px;font-weight:700}
 .qq .opts button.ok{background:light-dark(#e3f7e8,#1d4632);border-color:var(--leaf)}
 .qq .opts button.no{border-color:var(--coral)}
-.qq .why{margin:8px 0 0;color:var(--mute);font-size:16px;display:none}
+.qq .why{margin:8px 0 0;color:var(--mute);font-size:18px;display:none}
 .qq.done .why{display:block}
 .vowels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
 @media(max-width:560px){.vowels{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -94,7 +101,7 @@ footer{padding:10px 0 40px;text-align:center;color:var(--mute);font-size:14px}
 .vowels svg{width:70px;height:70px}
 .cvc{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:14px 0}
 .col{display:flex;flex-direction:column;gap:6px;align-items:center}
-.col .lab{font-size:14px;font-weight:700;color:var(--mute)}
+.col .lab{font-size:18px;font-weight:700;color:var(--mute)}
 .col .tiles{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-width:250px}
 .col .tiles button{width:48px;height:48px;font-size:26px;font-weight:800;background:var(--bg);border:3px solid var(--line);border-radius:12px}
 .col .tiles button[aria-pressed=true]{background:var(--sun);border-color:#e0b400;color:#143326}
@@ -110,7 +117,7 @@ footer{padding:10px 0 40px;text-align:center;color:var(--mute);font-size:14px}
 .bins{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .bin{background:var(--sky);border-radius:22px;padding:12px;min-height:120px}
 .bin h3{font-size:22px}
-.bin p{margin:2px 0 8px;color:var(--mute);font-size:15px}
+.bin p{margin:2px 0 8px;color:var(--mute);font-size:18px}
 .bin .in{display:flex;flex-wrap:wrap;gap:6px}
 .bin .in span{background:var(--bg);border-radius:12px;padding:2px 10px;font-weight:800}
 .tiles2{display:flex;justify-content:center;align-items:center;gap:8px;margin:12px 0;min-height:96px}
@@ -380,6 +387,8 @@ function step(){fx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(p=>{
 function cheer(el){const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,50);chime()}
 function bigCheer(){if(calm)return chime();for(let i=0;i<5;i++)setTimeout(()=>burst(innerWidth*(.2+Math.random()*.6),innerHeight*(.2+Math.random()*.3),90),i*300);chime()}
 const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+// text size
+(function(){const z=store.get('ss_textsize',1);function setZ(v){document.documentElement.style.setProperty('--z',v);$$('.tsz button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.z===+v));store.set('ss_textsize',v)}$$('.tsz button').forEach(b=>b.addEventListener('click',()=>setZ(+b.dataset.z)));setZ(z)})();
 // step navigation
 function setupSteps(key){const steps=$$('.step'),done=new Set(store.get(key,[]));let cur=0;
  $('#steps').innerHTML=steps.map((s,i)=>'<button data-i="'+i+'">'+(i+1)+'. '+s.dataset.short+'</button>').join('');
