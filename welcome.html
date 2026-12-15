@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to SoundStart Boot Camp</title>
+<meta name="claude:search" content="The welcome and orientation lesson of SoundStart Boot Camp, a phonics course for parents, tutors and teachers by Dr Maria. Participants meet Pip the parrot, see the three-day plan, rate their own starting confidence, and check their speaker and microphone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<script>
+/* Opens only inside Dr Maria's TrainerCentral course. Teacher preview: add #teacher-preview to the address. */
+(function(){var ok=/(^|\.)(trainercentral|trainercentralsite|zohositescontent|zoho)\.(in|com)$/;
+function host(u){try{return new URL(u).hostname}catch(e){return ''}}
+var inFrame=false;try{inFrame=window.self!==window.top}catch(e){inFrame=true}
+var allowed=location.hash==='#teacher-preview'||location.protocol==='file:'||location.hostname==='localhost'||location.hostname==='127.0.0.1';
+if(!allowed&&inFrame){var list=[];try{if(location.ancestorOrigins)for(var i=0;i<location.ancestorOrigins.length;i++)list.push(location.ancestorOrigins[i])}catch(e){}if(document.referrer)list.push(document.referrer);
+ for(var j=0;j<list.length;j++){if(ok.test(host(list[j]))){allowed=true;break}}}
+if(!allowed)document.documentElement.classList.add('locked')})();
+</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f2219);--ink:light-dark(#143326,#eef7f0);--soft:light-dark(#f2f9ef,#173126);--line:light-dark(#d5e8d2,#2b4a3b);--green:#1f7a4d;--leaf:#2fa866;--sun:#ffd23f;--coral:#ff6b57;--sky:light-dark(#e2f3ff,#16324a);--mute:light-dark(#4f6b5d,#a9c4b5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{border:0;border-radius:16px;min-height:44px}
+button:focus-visible{outline:4px solid var(--coral);outline-offset:3px}
+h1,h2,h3{line-height:1.1;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.btn{background:var(--sun);color:#143326;font-weight:700;padding:6px 18px;box-shadow:0 4px 0 #d9a900}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #d9a900}
+.btn.g{background:var(--leaf);color:#fff;box-shadow:0 4px 0 #1b7a45}
+.btn.c{background:var(--coral);color:#fff;box-shadow:0 4px 0 #c94b3a}
+.btn.o{background:var(--bg);border:2px solid var(--line);box-shadow:none}
+.btn:disabled{opacity:.45;cursor:default}
+.hi{color:var(--coral);font-weight:800}
+.pic{width:100%;height:auto;display:block}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.jump{animation:jump .5s}@keyframes jump{40%{transform:translateY(-12px) scale(1.05)}}
+html.locked body>*{display:none!important}html.locked body>#lockmsg{display:flex!important}
+#lockmsg{display:none;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;background:#1f7a4d;color:#fff;font:600 22px/1.4 "Baloo 2",system-ui,sans-serif}#lockmsg div{max-width:520px}
+header{background:var(--green);color:#fff;padding:14px 0 16px}
+.ht{display:flex;align-items:center;gap:14px}
+.ht svg{width:64px;height:74px;flex:none}
+.ht small{display:block;opacity:.85;font-size:15px;font-weight:600}
+.ht h1{font-size:clamp(28px,5vw,42px);font-weight:800}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.steps button{background:rgba(255,255,255,.14);color:#fff;min-height:36px;padding:0 12px;border-radius:20px;font-weight:700;font-size:15px}
+.steps button.done{background:rgba(255,255,255,.3)}
+.steps button[aria-current=true]{background:#fff;color:#143326}
+main{padding:22px 0 30px}
+.step{display:none}.step.on{display:block}
+.step h2{font-size:clamp(26px,4vw,36px);font-weight:800}
+.lead{color:var(--mute);margin:4px 0 16px;font-size:18px;max-width:780px}
+.card{background:var(--soft);border:2px solid var(--line);border-radius:24px;padding:16px}
+.tip{display:flex;gap:12px;align-items:flex-start;background:var(--sky);border-radius:22px;padding:12px 16px;margin-top:18px}
+.tip svg{width:52px;height:60px;flex:none}
+.tip b{display:block}
+.tip p{margin:2px 0}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;border-top:2px solid var(--line);padding-top:16px}
+.msg{text-align:center;font-weight:700;font-size:20px;min-height:32px;margin-top:10px}
+footer{padding:10px 0 40px;text-align:center;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="lockmsg"><div>This page opens inside Dr Maria's SoundStart Boot Camp on TrainerCentral.<br><br>Please sign in to your course to continue.</div></div>
+<header><div class="wrap"><div class="ht"><svg viewBox="0 0 120 140" class="pipsvg" role="img" aria-label="Pip the parrot"><path d="M10 118 Q60 108 112 120" stroke="#8a5a2b" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M52 112 L38 138 L50 136 L58 114Z" fill="#2c7be5"/><path d="M60 112 L56 139 L66 136 L66 114Z" fill="#ff6b57"/><ellipse cx="60" cy="84" rx="27" ry="34" fill="#34b86a"/><ellipse cx="66" cy="92" rx="15" ry="22" fill="#ffd23f"/><ellipse cx="44" cy="86" rx="12" ry="26" fill="#1f8f50" transform="rotate(12 44 86)"/><circle cx="62" cy="44" r="26" fill="#34b86a"/><path d="M44 22 Q50 6 60 18 Q64 4 72 20" fill="#ff6b57"/><ellipse cx="72" cy="42" rx="10" ry="11" fill="#fff"/><circle cx="73" cy="41" r="5" fill="#143326"/><circle cx="75" cy="39" r="1.6" fill="#fff"/><path d="M80 44 Q98 40 96 58 Q90 52 82 54Z" fill="#ff9f1c"/><path class="jaw" d="M80 53 Q90 56 89 62 Q82 62 79 56Z" fill="#e07b00"/></svg><div><small>SoundStart Boot Camp, Lesson 1</small><h1>Welcome and Orientation</h1></div></div><nav class="steps" id="steps" aria-label="Steps"></nav></div></header>
+<main class="wrap">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.who div{background:var(--bg);border-radius:16px;padding:10px 14px;font-weight:700}
+.days{display:grid;gap:14px}
+.day{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start}
+@media(max-width:560px){.day{grid-template-columns:minmax(0,1fr)}}
+.day .lbl{background:var(--green);color:#fff;border-radius:18px;padding:10px;text-align:center;font-weight:800;font-size:22px;line-height:1.1}
+.day .lbl small{display:block;font-size:14px;font-weight:600;opacity:.9}
+.day ul{margin:6px 0 0;padding-left:20px}
+.rate{display:grid;gap:10px}
+.rq{background:var(--soft);border-radius:18px;padding:10px 14px}
+.rq p{margin:0 0 6px;font-weight:700}
+.rq .opts{display:flex;gap:6px;flex-wrap:wrap}
+.rq button{background:var(--bg);border:2px solid var(--line);padding:2px 12px;font-weight:700;min-height:40px}
+.rq button[aria-pressed=true]{background:var(--sun);border-color:#e0b400;color:#143326}
+#rsum{margin-top:12px;font-weight:700}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:640px){.checks{grid-template-columns:minmax(0,1fr)}}
+.checks .card h3{font-size:22px}
+.ok{color:var(--leaf);font-weight:800}
+.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:640px){.how{grid-template-columns:minmax(0,1fr)}}
+.how .card b{font-size:20px;display:block}
+</style>
+
+<section class="step" data-short="Welcome">
+ <h2>Welcome to SoundStart Boot Camp</h2>
+ <p class="lead">A short, practical course that helps you teach young children to read through sounds.</p>
+ <div class="hero">
+  <div class="card">
+   <p style="margin-top:0">Over three days you will learn how sounds build words, how to plan short phonics lessons, how to make your own simple teaching materials, and how to guide a child from sounds to words to little stories.</p>
+   <p>The course is built on sound linguistic principles and real classroom experience. When you complete it, you receive a <b>Certificate of Completion</b> from The English Mentor, endorsed by Global Assessment Services (GAS), for training in phonics instruction and material design.</p>
+   <p style="margin-bottom:0"><b>This course is for:</b></p>
+   <div class="who"><div>Parents guiding early learners at home</div><div>Teachers in pre-primary and primary classrooms</div><div>Aspiring phonics instructors and private tutors</div><div>Educators seeking certified skill enhancement</div></div>
+  </div>
+  <div class="card" style="text-align:center"><div style="max-width:180px;margin:0 auto" id="hpip"></div><p style="font-size:20px;font-weight:700">Hello! I am Pip. I will help you hear the sounds all through this course.</p><button class="btn g" id="hello">Hear Pip</button></div>
+ </div>
+</section>
+
+<section class="step" data-short="Your three days">
+ <h2>Your three days</h2>
+ <p class="lead">Each day builds on the one before. The practice studio with Pip is open to you throughout.</p>
+ <div class="days">
+  <div class="day"><div class="lbl">Day 1<small>Welcome and Phonics Foundations</small></div><div class="card"><b>How phonics works</b><ul><li>Understanding sounds before letters</li><li>Short vowels and CVC words</li><li>Consonant sounds, blends and digraphs</li><li>Long vowels and silent e</li><li>Word families and simple reading patterns</li><li>Blending and segmenting, step by step</li><li>Mini reading practice</li></ul></div></div>
+  <div class="day"><div class="lbl">Day 2<small>Teaching and Material Design</small></div><div class="card"><b>Planning and making</b><ul><li>Planning short, effective lessons for children</li><li>Choosing the right activity for each stage</li><li>Making sound cards, blending strips, word ladders, mini-sentence cards and quick worksheets</li><li>Adapting content to your learner's pace</li></ul></div></div>
+  <div class="day"><div class="lbl">Day 3<small>Application and Practice</small></div><div class="card"><b>Teaching with confidence</b><ul><li>Guided teaching practice and gentle correction</li><li>From words to sentences to mini-stories</li><li>Real-life scenarios: when a child gets stuck or resists</li><li>Your SoundStart Boot Camp Certificate</li></ul></div></div>
+ </div>
+</section>
+
+<section class="step" data-short="Where am I now?">
+ <h2>Where am I now?</h2>
+ <p class="lead">Rate yourself honestly. Nobody else sees this. You will rate yourself again at the end of the course and see how far you have come.</p>
+ <div class="rate" id="rate"></div>
+ <div id="rsum" aria-live="polite"></div>
+</section>
+
+<section class="step" data-short="Device check">
+ <h2>Check your device</h2>
+ <p class="lead">The course uses sound. Check your speaker and microphone now so that everything works later.</p>
+ <div class="checks">
+  <div class="card"><h3>1. Speaker</h3><p>Press the button. You should hear Pip say "Hello, can you hear me?"</p><div class="row" style="justify-content:flex-start"><button class="btn g" id="spk">Play the test</button><button class="btn o" id="spkY">I heard it</button></div><p id="spkM" aria-live="polite"></p></div>
+  <div class="card"><h3>2. Microphone</h3><p>Press Record, say "Hello Pip", then listen to yourself.</p><div class="row" style="justify-content:flex-start"><button class="btn c" id="mic">Record 3 seconds</button><button class="btn o" id="micP" disabled>Hear me</button></div><p id="micM" aria-live="polite"></p></div>
+ </div>
+ <div class="tip">__PIP__<div><b>If you hear nothing</b><p>Turn up the volume and check the device is not on silent. Chrome on a computer or tablet works best. If the microphone is blocked, look for a small camera or microphone sign in the address bar and choose Allow.</p></div></div>
+</section>
+
+<section class="step" data-short="How this course works">
+ <h2>How this course works</h2>
+ <p class="lead">Everything you need is inside this course on TrainerCentral.</p>
+ <div class="how">
+  <div class="card"><b>Interactive lessons</b>Each lesson, like this one, has short steps with sounds to hear and activities to try. Go at your own pace.</div>
+  <div class="card"><b>Handouts</b>Printable summaries sit in each lesson's Handouts tab. Download them to keep.</div>
+  <div class="card"><b>Practise sounds with Pip</b>The practice studio, with sound pairs, listening games, word building, beats and recording, is in the last lesson.</div>
+  <div class="card"><b>Ask and share</b>Use the discussion space under each lesson to ask questions and share how your children are doing.</div>
+ </div>
+ <div class="card" style="margin-top:16px;text-align:center"><p style="font-size:22px;font-weight:800;margin:0">You are ready to begin.</p><p style="margin:4px 0 10px">Next lesson: Phonics Foundations</p><button class="btn c" id="ready">I'm ready</button></div>
+</section>
+
+</main>
+<footer>Created by Dr Maria Mercy Amutha Amalraj for SoundStart Boot Camp, The English Mentor</footer>
+<script>
+{
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const card=k=>'<rect x="6" y="28" width="108" height="64" rx="16" fill="#fff" stroke="#d5e8d2" stroke-width="3"/><text x="60" y="'+(k.length>4?72:76)+'" text-anchor="middle" font-size="'+(k.length>4?30:38)+'" font-weight="800" fill="#143326" font-family="Baloo 2,sans-serif">'+k+'</text>';
+const art=k=>P[k]||card(k);
+const pic=(k,el)=>{if(el){el.innerHTML=art(k);el.setAttribute('aria-label',k);return ''}return '<svg viewBox="0 0 120 120" class="pic" role="img" aria-label="'+k+'">'+art(k)+'</svg>'};
+const mark=(w,h)=>{if(!h)return w;const i=w.indexOf(h);if(i<0)return w;return w.slice(0,i)+'<span class="hi">'+h+'</span>'+w.slice(i+h.length)};
+let voice=null;
+function pickVoice(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/en-IN/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}catch(e){}}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+function say(text,rate,onWord){return new Promise(res=>{let done=false;const end=()=>{if(done)return;done=true;res()};setTimeout(end,1200+text.length*110);try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);if(voice)u.voice=voice;u.lang=voice?voice.lang:'en-GB';u.rate=rate||.8;u.onend=end;u.onerror=end;if(onWord)u.onboundary=e=>{if(e.name==='word'||e.charIndex!==undefined)onWord(e.charIndex)};speechSynthesis.speak(u)}catch(e){end()}})}
+let ac=null;function actx(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();return ac}
+function tone(f,t,d,v){try{const a=actx(),o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,a.currentTime+t);g.gain.linearRampToValueAtTime(v||.16,a.currentTime+t+.02);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+t+d);o.connect(g).connect(a.destination);o.start(a.currentTime+t);o.stop(a.currentTime+t+d+.05)}catch(e){}}
+function chime(){[523,659,784].forEach((f,i)=>tone(f,i*.08,.22))}
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fwc=document.createElement('canvas');fwc.style.cssText='position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:50';fwc.setAttribute('aria-hidden','true');document.body.appendChild(fwc);
+const fx=fwc.getContext('2d');let parts=[],fwOn=false;const FWC=['#ff6b57','#ffd23f','#2fa866','#2c7be5','#9b5de5','#ff6b9a'];
+function fwSize(){const d=devicePixelRatio||1;fwc.width=innerWidth*d;fwc.height=innerHeight*d;fx.setTransform(d,0,0,d,0,0)}fwSize();addEventListener('resize',fwSize);
+function burst(x,y,n){if(calm)return;for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=2+Math.random()*5;parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-1,l:55+Math.random()*30,c:FWC[i%FWC.length],r:2+Math.random()*3})}if(!fwOn){fwOn=true;requestAnimationFrame(step)}}
+function step(){fx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.08;p.l--;fx.globalAlpha=Math.max(0,Math.min(1,p.l/40));fx.fillStyle=p.c;fx.fillRect(p.x,p.y,p.r*2,p.r*2);return p.l>0});fx.globalAlpha=1;if(parts.length)requestAnimationFrame(step);else{fwOn=false;fx.clearRect(0,0,innerWidth,innerHeight)}}
+function cheer(el){const r=el.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,50);chime()}
+function bigCheer(){if(calm)return chime();for(let i=0;i<5;i++)setTimeout(()=>burst(innerWidth*(.2+Math.random()*.6),innerHeight*(.2+Math.random()*.3),90),i*300);chime()}
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+// step navigation
+function setupSteps(key){const steps=$$('.step'),done=new Set(store.get(key,[]));let cur=0;
+ $('#steps').innerHTML=steps.map((s,i)=>'<button data-i="'+i+'">'+(i+1)+'. '+s.dataset.short+'</button>').join('');
+ function go(i){cur=i;steps.forEach((s,j)=>s.classList.toggle('on',j===i));done.add(i);store.set(key,[...done]);$$('#steps button').forEach((b,j)=>{b.setAttribute('aria-current',j===i);b.classList.toggle('done',done.has(j))});scrollTo({top:0,behavior:'smooth'});steps[i].dispatchEvent(new Event('open'))}
+ $$('#steps button').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.i)));
+ steps.forEach((s,i)=>{const n=document.createElement('div');n.className='nav';n.innerHTML=(i?'<button class="btn o" data-d="-1">Back</button>':'<span></span>')+(i<steps.length-1?'<button class="btn g" data-d="1">Next: '+steps[i+1].dataset.short+'</button>':'<span></span>');s.appendChild(n);n.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>go(i+ +b.dataset.d)))});
+ go(0)}
+
+$('#hpip').innerHTML=document.querySelector('.ht svg').outerHTML;
+$$('.tip').forEach(t=>t.innerHTML=t.innerHTML.replace('__PIP__',document.querySelector('.ht svg').outerHTML));
+$('#hello').addEventListener('click',()=>say('Hello! I am Pip. Welcome to SoundStart Boot Camp!'));
+const RQ=['I can explain the difference between a letter and a sound.','I can help a child blend sounds to read a short word.','I know what digraphs and blends are.','I can plan a short phonics activity.','I can make simple materials such as sound cards.','I feel confident guiding a young reader.'];
+const LV=['Not yet','A little','Mostly','Confidently'];
+let rs=store.get('ss_selfrate_start',{});
+$('#rate').innerHTML=RQ.map((q,i)=>'<div class="rq"><p>'+q+'</p><div class="opts">'+LV.map((l,j)=>'<button data-q="'+i+'" data-v="'+j+'" aria-pressed="'+(rs[i]===j)+'">'+l+'</button>').join('')+'</div></div>').join('');
+function sum(){const n=Object.keys(rs).length;if(n<RQ.length){$('#rsum').textContent=n?'Rated '+n+' of '+RQ.length+'.':'';return}const avg=Object.values(rs).reduce((a,b)=>a+b,0)/RQ.length;$('#rsum').textContent='Thank you. '+(avg<1.5?'You are at the start of the journey, which is exactly what this course is for.':avg<2.5?'You already have some foundations. This course will make them stronger.':'You already feel confident. Look out for new ideas and materials to add to your teaching.')}
+$$('#rate button').forEach(b=>b.addEventListener('click',()=>{rs[b.dataset.q]=+b.dataset.v;store.set('ss_selfrate_start',rs);b.parentElement.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));sum()}));sum();
+$('#spk').addEventListener('click',()=>{say('Hello, can you hear me?');$('#spkM').textContent='Playing...'});
+$('#spkY').addEventListener('click',e=>{$('#spkM').innerHTML='<span class="ok">Speaker working.</span>';cheer(e.target)});
+let blobUrl=null;
+$('#mic').addEventListener('click',async()=>{try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const ch=[];const r=new MediaRecorder(st);r.ondataavailable=e=>ch.push(e.data);r.onstop=()=>{st.getTracks().forEach(t=>t.stop());blobUrl=URL.createObjectURL(new Blob(ch,{type:r.mimeType||'audio/webm'}));$('#micP').disabled=false;$('#micM').textContent='Recorded. Press Hear me.'};r.start();$('#micM').textContent='Recording... say "Hello Pip"';setTimeout(()=>r.stop(),3000)}catch(e){$('#micM').textContent='The microphone is blocked on this device or in this view. You can still do every listening activity; only recording needs it.'}});
+$('#micP').addEventListener('click',e=>{if(blobUrl){new Audio(blobUrl).play().catch(()=>{});$('#micM').innerHTML='<span class="ok">Microphone working.</span>';cheer(e.target)}});
+$('#ready').addEventListener('click',e=>{bigCheer();say('Wonderful! See you in Phonics Foundations.');e.target.textContent='See you in Phonics Foundations!'});
+setupSteps('ss_welcome_steps');
+
+}
+</script>
+</body>
+</html>
